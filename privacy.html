@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0b0f12">
+<title>Privacy Policy — Off-Grid Hike</title>
+<meta name="description" content="Off-Grid Hike's privacy policy: no data collection, no networking, no tracking. Location and barometer data stay on your device.">
+<script>
+(function () {
+  var langs = ["en", "zh-Hans", "es", "hi", "ar"], q, saved = null;
+  try { q = new URLSearchParams(location.search).get("lang"); } catch (e) { q = null; }
+  try { saved = localStorage.getItem("baroline-lang"); } catch (e) {}
+  var lang = langs.indexOf(q) > -1 ? q : (langs.indexOf(saved) > -1 ? saved : "en");
+  var root = document.documentElement;
+  root.lang = lang;
+  root.setAttribute("data-lang", lang);
+  root.dir = lang === "ar" ? "rtl" : "ltr";
+})();
+</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a class="skip" href="#main"><span class="i18n" lang="en">Skip to content</span><span class="i18n" lang="zh-Hans">跳到正文</span><span class="i18n" lang="es">Saltar al contenido</span><span class="i18n" lang="hi">मुख्य सामग्री पर जाएँ</span><span class="i18n" lang="ar">تخطَّ إلى المحتوى</span></a>
+
+<header class="site-head">
+  <div class="wrap head-bar">
+    <a class="brand" href="index.html" aria-label="Off-Grid Hike — home">
+      <span class="brand-glyph" aria-hidden="true"></span>
+      <span>Off-Grid Hike <span class="brand-cn">断网徒步</span></span>
+    </a>
+    <div class="langs" role="group" aria-label="Language / 语言 / Idioma / भाषा / اللغة">
+      <button type="button" data-set-lang="en" lang="en" aria-pressed="true">English</button>
+      <button type="button" data-set-lang="zh-Hans" lang="zh-Hans" aria-pressed="false">简体中文</button>
+      <button type="button" data-set-lang="es" lang="es" aria-pressed="false">Español</button>
+      <button type="button" data-set-lang="hi" lang="hi" aria-pressed="false">हिन्दी</button>
+      <button type="button" data-set-lang="ar" lang="ar" aria-pressed="false">العربية</button>
+    </div>
+  </div>
+  <div class="wrap nav-bar">
+    <nav class="nav" aria-label="Primary">
+      <a href="index.html"><span class="i18n" lang="en">Home</span><span class="i18n" lang="zh-Hans">首页</span><span class="i18n" lang="es">Inicio</span><span class="i18n" lang="hi">मुख्य पृष्ठ</span><span class="i18n" lang="ar">الرئيسية</span></a>
+      <a href="privacy.html" aria-current="page"><span class="i18n" lang="en">Privacy</span><span class="i18n" lang="zh-Hans">隐私</span><span class="i18n" lang="es">Privacidad</span><span class="i18n" lang="hi">गोपनीयता</span><span class="i18n" lang="ar">الخصوصية</span></a>
+      <a href="support.html"><span class="i18n" lang="en">Support</span><span class="i18n" lang="zh-Hans">支持</span><span class="i18n" lang="es">Ayuda</span><span class="i18n" lang="hi">सहायता</span><span class="i18n" lang="ar">الدعم</span></a>
+      <a href="terms.html"><span class="i18n" lang="en">Terms</span><span class="i18n" lang="zh-Hans">条款</span><span class="i18n" lang="es">Términos</span><span class="i18n" lang="hi">शर्तें</span><span class="i18n" lang="ar">الشروط</span></a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+
+<!-- ============================== ENGLISH ============================== -->
+<section class="page" lang="en">
+  <p class="lang-marker">English</p>
+  <div class="wrap">
+    <div class="page-head">
+      <p class="eyebrow"><span class="dot" aria-hidden="true"></span>Legal · Privacy</p>
+      <h1>Privacy Policy</h1>
+      <p class="meta">Effective <time datetime="2026-11-26">26 November 2026</time> · Version 1.0</p>
+    </div>
+    <div class="summary">
+      <p><strong>The short version:</strong> Off-Grid Hike collects no data. The app contains no networking code, no analytics, no crash reporting, no ads, no tracking and no third-party SDKs. Everything you record stays in the app's private storage on your iPhone.</p>
+    </div>
+    <div class="legal">
+      <section>
+        <h2><span class="n">01</span>Who we are</h2>
+        <p>Off-Grid Hike (断网徒步) is an independent iOS app developed and published by Zhang Xiao, an individual developer. In this policy, “we”, “us” and “our” mean the developer of Off-Grid Hike; “the app” means Off-Grid Hike for iPhone; and “you” means the person using the app. You can contact us at <a href="mailto:593891991@qq.com">593891991@qq.com</a>.</p>
+      </section>
+      <section>
+        <h2><span class="n">02</span>What the app does</h2>
+        <p>Off-Grid Hike is an offline barometric altimeter and trip recorder for hiking. It uses the iPhone's barometer, GPS and motion sensors to show current altitude, air pressure and vertical speed, and to record a track while you walk. It can save trips, mark waypoints, attach photos you add, and export data as CSV, GPX or an encrypted package. There is no store, no account system, no social features and no user-generated content.</p>
+      </section>
+      <section>
+        <h2><span class="n">03</span>What data we collect — none</h2>
+        <p>We collect no personal data and no device data. In particular, Off-Grid Hike does not collect or transmit:</p>
+        <ul>
+          <li>your name, email address, phone number or postal address;</li>
+          <li>Apple Account details or payment information;</li>
+          <li>precise or approximate location, GPS tracks, altitude or barometer readings;</li>
+          <li>photos, waypoints, notes or trip history;</li>
+          <li>device identifiers, advertising identifiers or IP addresses;</li>
+          <li>usage statistics, analytics events, crash logs or diagnostics;</li>
+          <li>contacts, calendars, health data, microphone or camera content.</li>
+        </ul>
+        <p>Because no data is collected, there is nothing for us to sell, share or disclose. The App Store privacy label for Off-Grid Hike reads <strong>“Data Not Collected”</strong>.</p>
+        <h3>This website</h3>
+        <p>This site is a set of static HTML files. It sets no cookies, runs no analytics and loads no external fonts, scripts or images. The only thing stored in your browser is your language preference, under the localStorage key <code>baroline-lang</code>; it stays on your device and is never sent to us.</p>
+      </section>
+      <section>
+        <h2><span class="n">04</span>Permissions and why</h2>
+        <p>Off-Grid Hike asks only for what a recording needs:</p>
+        <ul>
+          <li><strong>Location — “While Using the App”, plus background location while a recording is active.</strong> A hike can last 6–10 hours with the screen locked, and the track has to keep recording. Location is used to draw the track and to anchor altitude; it never leaves the device.</li>
+          <li><strong>Motion &amp; Fitness — required to read the iPhone barometer</strong> (pressure and relative altitude). It is used only during an active recording.</li>
+          <li><strong>Face ID / passcode — an optional app lock.</strong> Face ID is handled entirely by iOS. The app receives only a success or failure result and never sees biometric data, which never leaves the device.</li>
+        </ul>
+        <p>You can change or revoke any permission in iOS Settings at any time. If location or motion access is denied, recording and pressure altitude cannot work; the app will tell you so rather than invent a reading.</p>
+      </section>
+      <section>
+        <h2><span class="n">05</span>Where data is stored</h2>
+        <p>Recordings, waypoints, photos and settings are stored in the app's private sandbox on your iPhone. iOS protects this container with file encryption and, when enabled, your device passcode. We operate no server that receives your data and receive no copy. The app does not sync this data to iCloud, and it is not shared with third parties. Deleting the app deletes its sandbox and everything in it; this cannot be undone. Export any files you want to keep before deleting the app.</p>
+      </section>
+      <section>
+        <h2><span class="n">06</span>Backups</h2>
+        <p>The app marks its recording files with the <code>isExcludedFromBackup</code> flag, which tells iOS to leave them out of device backups. Honest nuance: iCloud device backup is created and controlled by iOS and your iCloud settings, not by the app. We cannot guarantee how iOS, a future system version or a third-party backup tool will treat that flag, and a backup that already contains app data is outside our control. If you want your tracks to stay strictly on the device, turn off iCloud Backup for this iPhone (or exclude the app) and keep your own GPX/CSV exports. If you rely on backups, export and verify them.</p>
+      </section>
+      <section>
+        <h2><span class="n">07</span>No store, no account</h2>
+        <p>Off-Grid Hike has no store inside it and nothing to buy. There is no in-app charge, no recurring fee and no account: you do not sign in, you are never asked to pay again, and there is nothing to restore. The app makes no network requests of any kind — no HTTP, no analytics, no crash reporting and no third-party SDK. Every feature is included from the first launch.</p>
+      </section>
+      <section>
+        <h2><span class="n">08</span>Children</h2>
+        <p>Off-Grid Hike is rated 4+ and is suitable for a general audience. It is not directed at children, and because it collects no data, we do not knowingly collect personal information from children — or from anyone else. There are no accounts, ads, social features or anything to buy inside the app. Parents can manage App Store activity on the device with Screen Time.</p>
+      </section>
+      <section>
+        <h2><span class="n">09</span>Changes</h2>
+        <p>We may update this policy when the app or the law changes. The effective date and version at the top of this page will change, and the previous version will no longer apply from that date. If a change is material, we will highlight it on this page before it takes effect. Because we collect no contact details, we cannot email you about changes; please check this page. Continuing to use the app after the effective date means you accept the updated policy.</p>
+      </section>
+      <section>
+        <h2><span class="n">10</span>Contact</h2>
+        <p>Questions about this policy or about privacy in Off-Grid Hike? Email <a href="mailto:593891991@qq.com">593891991@qq.com</a>. We read every message. Off-Grid Hike has no store and no account, so there is nothing billing-related we can look up; for App Store matters, Apple Support can help. This policy is published in five languages; the versions are intended to be equivalent, and if you find a discrepancy, please tell us so we can correct it.</p>
+      </section>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== 简体中文 ============================== -->
+<section class="page" lang="zh-Hans">
+  <p class="lang-marker">简体中文</p>
+  <div class="wrap">
+    <div class="page-head">
+      <p class="eyebrow"><span class="dot" aria-hidden="true"></span>法律 · 隐私</p>
+      <h1>隐私政策</h1>
+      <p class="meta">生效日期：<time datetime="2026-11-26">2026 年 11 月 26 日</time> · 版本 1.0</p>
+    </div>
+    <div class="summary">
+      <p><strong>简要版：</strong>断网徒步不收集任何数据。App 中没有联网代码，没有统计分析，没有崩溃上报，没有广告，没有追踪，也没有任何第三方 SDK。你记录的一切，都保存在 iPhone 上 App 的私有存储中。</p>
+    </div>
+    <div class="legal">
+      <section>
+        <h2><span class="n">01</span>我们是谁</h2>
+        <p>断网徒步（Off-Grid Hike）是一款独立的 iOS App，由个人开发者 Zhang Xiao 开发并发布。在本政策中，“我们”指断网徒步的开发者；“本 App”指 iPhone 版断网徒步；“你”指使用本 App 的人。联系方式：<a href="mailto:593891991@qq.com">593891991@qq.com</a>。</p>
+      </section>
+      <section>
+        <h2><span class="n">02</span>本 App 做什么</h2>
+        <p>断网徒步是一款用于徒步的离线气压海拔仪和行程记录器。它使用 iPhone 的气压计、GPS 和运动传感器，显示当前海拔、气压和垂直速度，并在你行走时记录轨迹。它可以保存行程、标记航点、附上你添加的照片，并把数据导出为 CSV、GPX 或加密包。App 内没有商店，没有账号系统，没有社交功能，也没有用户生成内容。</p>
+      </section>
+      <section>
+        <h2><span class="n">03</span>我们收集哪些数据——没有</h2>
+        <p>我们不收集任何个人数据，也不收集任何设备数据。具体来说，断网徒步不会收集或传输：</p>
+        <ul>
+          <li>姓名、电子邮箱、电话号码或通信地址；</li>
+          <li>Apple 账户信息或支付信息；</li>
+          <li>精确或粗略的位置、GPS 轨迹、海拔或气压读数；</li>
+          <li>照片、航点、笔记或行程历史；</li>
+          <li>设备标识符、广告标识符或 IP 地址；</li>
+          <li>使用统计、分析事件、崩溃日志或诊断信息；</li>
+          <li>通讯录、日历、健康数据、麦克风或相机内容。</li>
+        </ul>
+        <p>既然不收集数据，也就没有数据可供我们出售、共享或披露。断网徒步在 App Store 的隐私标签为<strong>“未收集数据”</strong>。</p>
+        <h3>关于本网站</h3>
+        <p>本站由一组静态 HTML 文件组成，不设置 Cookie，不运行统计分析，也不加载任何外部字体、脚本或图片。浏览器中唯一保存的信息是你的语言偏好，存放在 localStorage 的 <code>baroline-lang</code> 键下；它留在你的设备上，永远不会发送给我们。</p>
+      </section>
+      <section>
+        <h2><span class="n">04</span>权限与用途</h2>
+        <p>断网徒步只申请记录所必需的权限：</p>
+        <ul>
+          <li><strong>位置——“使用 App 期间”，以及在记录进行时允许后台定位。</strong>一次徒步可能持续 6–10 小时，屏幕常常锁定，轨迹必须继续记录。位置用于绘制轨迹和校准海拔，绝不离开设备。</li>
+          <li><strong>运动与健身——读取 iPhone 气压计（气压与相对海拔）所必需。</strong>仅在记录进行时使用。</li>
+          <li><strong>Face ID / 密码——可选的 App 锁。</strong>Face ID 完全由 iOS 处理。App 只会收到成功或失败的结果，永远看不到生物识别数据，这些数据也永远不会离开设备。</li>
+        </ul>
+        <p>你可以随时在 iOS“设置”中更改或撤销任何权限。如果位置或运动权限被拒绝，记录和气压海拔将无法工作；App 会明确告知你，而不会编造读数。</p>
+      </section>
+      <section>
+        <h2><span class="n">05</span>数据存储在哪里</h2>
+        <p>轨迹、航点、照片和设置都存放在 iPhone 上 App 的私有沙盒中。iOS 通过文件加密以及（如已启用）设备密码保护这个容器。我们不运营任何会接收你数据的服务器，也收不到任何副本。App 不会把这些数据同步到 iCloud，也不会与第三方共享。删除 App 会删除它的沙盒及其中所有内容，且无法撤销。如需保留，请在删除 App 前导出文件。</p>
+      </section>
+      <section>
+        <h2><span class="n">06</span>备份</h2>
+        <p>App 会为记录文件标记 <code>isExcludedFromBackup</code>，告诉 iOS 在设备备份中跳过这些文件。需要如实说明的是：iCloud 设备备份由 iOS 和你的 iCloud 设置创建与控制，不由 App 决定。我们无法保证 iOS、未来的系统版本或第三方备份工具会如何处理这一标记；已经包含 App 数据的备份也不在我们的控制范围内。如果你希望轨迹严格只留在设备上，请关闭这台 iPhone 的 iCloud 备份（或将本 App 排除在备份之外），并自行保存 GPX/CSV 导出。如果你依赖备份，请导出并验证。</p>
+      </section>
+      <section>
+        <h2><span class="n">07</span>没有商店，也没有账号</h2>
+        <p>断网徒步内没有商店，所有功能都直接可用。没有 App 内收费，没有周期性费用，也没有账号：不需要登录，不会被要求再次付款，也没有东西需要恢复。App 不发起任何形式的网络请求——没有 HTTP，没有统计分析，没有崩溃上报，也没有第三方 SDK。所有功能从第一次打开起就已包含。</p>
+      </section>
+      <section>
+        <h2><span class="n">08</span>儿童</h2>
+        <p>断网徒步的年龄评级为 4+，适合一般受众。本 App 并非面向儿童，且由于不收集任何数据，我们不会有意收集儿童或任何其他人的个人信息。App 没有账号、广告、社交功能，也没有任何内置商店。家长仍可通过“屏幕使用时间”管理设备上的 App Store 活动。</p>
+      </section>
+      <section>
+        <h2><span class="n">09</span>变更</h2>
+        <p>当 App 或法律发生变化时，我们可能更新本政策。页面顶部的生效日期和版本号会随之更新，旧版本自该日期起不再适用。如果变更属于重大变更，我们会在生效前于本页显著说明。由于我们不收集联系方式，无法通过电子邮件通知你变更，请留意本页。在生效日期后继续使用 App，即表示你接受更新后的政策。</p>
+      </section>
+      <section>
+        <h2><span class="n">10</span>联系</h2>
+        <p>对本政策或断网徒步的隐私处理有疑问？请发邮件至 <a href="mailto:593891991@qq.com">593891991@qq.com</a>。每一封邮件我们都会阅读。断网徒步没有商店，也没有账号，因此没有与账单相关的信息可以查询；如需 App Store 方面的帮助，请联系 Apple 支持。本政策以五种语言发布；各语言版本应力求一致，如发现差异，请告知我们以便更正。</p>
+      </section>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== ESPAÑOL ============================== -->
+<section class="page" lang="es">
+  <p class="lang-marker">Español</p>
+  <div class="wrap">
+    <div class="page-head">
+      <p class="eyebrow"><span class="dot" aria-hidden="true"></span>Legal · Privacidad</p>
+      <h1>Política de privacidad</h1>
+      <p class="meta">En vigor: <time datetime="2026-11-26">26 de noviembre de 2026</time> · Versión 1.0</p>
+    </div>
+    <div class="summary">
+      <p><strong>La versión breve:</strong> Off-Grid Hike no recopila ningún dato. La app no contiene código de red, analítica, informes de fallos, anuncios, rastreo ni SDK de terceros. Todo lo que registras se queda en el almacenamiento privado de la app en tu iPhone.</p>
+    </div>
+    <div class="legal">
+      <section>
+        <h2><span class="n">01</span>Quiénes somos</h2>
+        <p>Off-Grid Hike (断网徒步) es una app iOS independiente desarrollada y publicada por Zhang Xiao, desarrollador individual. En esta política, «nosotros» se refiere al desarrollador de Off-Grid Hike; «la app», a Off-Grid Hike para iPhone; y «tú», a la persona que usa la app. Puedes escribirnos a <a href="mailto:593891991@qq.com">593891991@qq.com</a>.</p>
+      </section>
+      <section>
+        <h2><span class="n">02</span>Qué hace la app</h2>
+        <p>Off-Grid Hike es un altímetro barométrico y un registrador de rutas sin conexión para senderismo. Usa el barómetro, el GPS y los sensores de movimiento del iPhone para mostrar la altitud, la presión del aire y la velocidad vertical actuales, y para grabar una ruta mientras caminas. Puede guardar rutas, marcar puntos de ruta, adjuntar fotos que añadas y exportar datos en CSV, GPX o un paquete cifrado. No tiene tienda, ni cuentas, ni funciones sociales, ni contenido generado por usuarios.</p>
+      </section>
+      <section>
+        <h2><span class="n">03</span>Qué datos recopilamos: ninguno</h2>
+        <p>No recopilamos datos personales ni datos del dispositivo. En concreto, Off-Grid Hike no recopila ni transmite:</p>
+        <ul>
+          <li>tu nombre, correo electrónico, teléfono ni dirección postal;</li>
+          <li>datos de la cuenta de Apple ni información de pago;</li>
+          <li>ubicación precisa o aproximada, rutas GPS, altitud o lecturas del barómetro;</li>
+          <li>fotos, puntos de ruta, notas ni historial de rutas;</li>
+          <li>identificadores del dispositivo, identificadores publicitarios ni direcciones IP;</li>
+          <li>estadísticas de uso, eventos analíticos, registros de fallos ni diagnósticos;</li>
+          <li>contactos, calendario, datos de salud, micrófono ni contenido de la cámara.</li>
+        </ul>
+        <p>Como no se recopila ningún dato, no hay nada que podamos vender, compartir ni revelar. La etiqueta de privacidad de Off-Grid Hike en el App Store indica <strong>«No se recopilan datos»</strong>.</p>
+        <h3>Sobre este sitio web</h3>
+        <p>Este sitio es un conjunto de archivos HTML estáticos. No usa cookies, no ejecuta analítica y no carga fuentes, scripts ni imágenes externas. Lo único que se guarda en tu navegador es tu preferencia de idioma, en la clave <code>baroline-lang</code> de localStorage; permanece en tu dispositivo y nunca se nos envía.</p>
+      </section>
+      <section>
+        <h2><span class="n">04</span>Permisos y para qué sirven</h2>
+        <p>Off-Grid Hike solo solicita lo que necesita una grabación:</p>
+        <ul>
+          <li><strong>Ubicación: «Al usar la app», más ubicación en segundo plano mientras hay una grabación activa.</strong> Una ruta puede durar de 6 a 10 horas con la pantalla bloqueada, y la ruta debe seguir grabándose. La ubicación se usa para dibujar la ruta y calibrar la altitud; nunca sale del dispositivo.</li>
+          <li><strong>Movimiento y forma física: necesario para leer el barómetro del iPhone</strong> (presión y altitud relativa). Solo se usa durante una grabación activa.</li>
+          <li><strong>Face ID / código: bloqueo opcional de la app.</strong> Face ID lo gestiona iOS por completo. La app solo recibe un resultado correcto o incorrecto y nunca ve datos biométricos, que jamás salen del dispositivo.</li>
+        </ul>
+        <p>Puedes cambiar o revocar cualquier permiso en los Ajustes de iOS. Si se deniega el acceso a ubicación o movimiento, la grabación y la altitud por presión no pueden funcionar; la app te lo dirá en vez de inventar una lectura.</p>
+      </section>
+      <section>
+        <h2><span class="n">05</span>Dónde se guardan los datos</h2>
+        <p>Las rutas, los puntos de ruta, las fotos y los ajustes se guardan en el espacio privado de la app en tu iPhone. iOS protege ese contenedor con cifrado de archivos y, si lo activas, con el código del dispositivo. No gestionamos ningún servidor que reciba tus datos ni recibimos copia alguna. La app no sincroniza estos datos con iCloud ni los comparte con terceros. Borrar la app elimina su espacio y todo lo que contiene, sin posibilidad de deshacerlo. Exporta los archivos que quieras conservar antes de borrarla.</p>
+      </section>
+      <section>
+        <h2><span class="n">06</span>Copias de seguridad</h2>
+        <p>La app marca sus archivos de grabación con <code>isExcludedFromBackup</code>, una indicación para que iOS los deje fuera de las copias de seguridad del dispositivo. Con honestidad: las copias de iCloud las crea y controla iOS junto con tus ajustes de iCloud, no la app. No podemos garantizar cómo tratará esa marca iOS, una versión futura del sistema o una herramienta de copia de terceros, y una copia que ya contenga datos de la app queda fuera de nuestro control. Si quieres que tus rutas permanezcan estrictamente en el dispositivo, desactiva la copia de iCloud de este iPhone (o excluye la app) y conserva tus propias exportaciones GPX/CSV. Si dependes de las copias, expórtalas y verifícalas.</p>
+      </section>
+      <section>
+        <h2><span class="n">07</span>Sin tienda y sin cuenta</h2>
+        <p>Off-Grid Hike no tiene ninguna tienda y nada que comprar. No hay cargos dentro de la app, ni cuotas recurrentes, ni cuenta: no inicias sesión, nunca se te pide pagar de nuevo y no hay nada que restaurar. La app no hace ninguna petición de red — ni HTTP, ni analítica, ni informes de fallos, ni SDK de terceros. Todas las funciones están incluidas desde la primera apertura.</p>
+      </section>
+      <section>
+        <h2><span class="n">08</span>Menores</h2>
+        <p>Off-Grid Hike tiene una calificación de 4+ y es apta para público general. No está dirigida a menores y, como no recopila datos, no recopilamos conscientemente información personal de menores ni de ninguna otra persona. No hay cuentas, anuncios, funciones sociales ni nada que comprar dentro de la app. Los padres pueden gestionar la actividad del App Store en el dispositivo con Tiempo en Pantalla.</p>
+      </section>
+      <section>
+        <h2><span class="n">09</span>Cambios</h2>
+        <p>Podemos actualizar esta política si cambia la app o la ley. La fecha de entrada en vigor y la versión de la cabecera se actualizarán, y la versión anterior dejará de aplicarse desde esa fecha. Si el cambio es importante, lo destacaremos en esta página antes de que entre en vigor. Como no recopilamos datos de contacto, no podemos avisarte por correo; consulta esta página. Seguir usando la app después de la fecha de entrada en vigor implica aceptar la política actualizada.</p>
+      </section>
+      <section>
+        <h2><span class="n">10</span>Contacto</h2>
+        <p>¿Tienes dudas sobre esta política o sobre la privacidad en Off-Grid Hike? Escribe a <a href="mailto:593891991@qq.com">593891991@qq.com</a>. Leemos todos los mensajes. Como Off-Grid Hike no tiene tienda ni cuenta, no podemos consultar nada relacionado con la facturación; para asuntos del App Store, el Soporte de Apple puede ayudarte. Esta política se publica en cinco idiomas; las versiones deben ser equivalentes, y si detectas alguna discrepancia, avísanos para corregirla.</p>
+      </section>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== हिन्दी ============================== -->
+<section class="page" lang="hi">
+  <p class="lang-marker">हिन्दी</p>
+  <div class="wrap">
+    <div class="page-head">
+      <p class="eyebrow"><span class="dot" aria-hidden="true"></span>क़ानूनी · गोपनीयता</p>
+      <h1>गोपनीयता नीति</h1>
+      <p class="meta">प्रभावी तिथि: <time datetime="2026-11-26">26 नवंबर 2026</time> · संस्करण 1.0</p>
+    </div>
+    <div class="summary">
+      <p><strong>छोटी बात:</strong> Off-Grid Hike कोई डेटा एकत्र नहीं करता। ऐप में नेटवर्किंग कोड, एनालिटिक्स, क्रैश रिपोर्टिंग, विज्ञापन, ट्रैकिंग या तीसरे पक्ष का कोई SDK नहीं है। आप जो कुछ भी रिकॉर्ड करते हैं, वह आपके iPhone पर ऐप के निजी संग्रह में ही रहता है।</p>
+    </div>
+    <div class="legal">
+      <section>
+        <h2><span class="n">01</span>हम कौन हैं</h2>
+        <p>Off-Grid Hike (断网徒步) एक स्वतंत्र iOS ऐप है, जिसे व्यक्तिगत डेवलपर Zhang Xiao ने विकसित और प्रकाशित किया है। इस नीति में “हम” का अर्थ Off-Grid Hike के डेवलपर से है; “ऐप” का अर्थ iPhone के लिए Off-Grid Hike से है; और “आप” का अर्थ ऐप इस्तेमाल करने वाले व्यक्ति से है। संपर्क: <a href="mailto:593891991@qq.com">593891991@qq.com</a>।</p>
+      </section>
+      <section>
+        <h2><span class="n">02</span>ऐप क्या करता है</h2>
+        <p>Off-Grid Hike हाइकिंग के लिए एक ऑफ़लाइन बैरोमीट्रिक अल्टीमीटर और यात्रा रिकॉर्डर है। यह iPhone के बैरोमीटर, GPS और मोशन सेंसर का उपयोग करके मौजूदा ऊँचाई, हवा का दबाव और ऊर्ध्वाधर गति दिखाता है, और चलते समय ट्रैक रिकॉर्ड करता है। यह यात्राएँ सहेज सकता है, वेपॉइंट जोड़ सकता है, आपके द्वारा जोड़ी गई फ़ोटो संलग्न कर सकता है, और डेटा को CSV, GPX या एन्क्रिप्टेड पैकेज में निर्यात कर सकता है। इसमें कोई स्टोर, खाता प्रणाली, सोशल सुविधाएँ या उपयोगकर्ता द्वारा बनाई गई सामग्री नहीं है।</p>
+      </section>
+      <section>
+        <h2><span class="n">03</span>हम कौन-सा डेटा एकत्र करते हैं — कोई नहीं</h2>
+        <p>हम कोई व्यक्तिगत डेटा या डिवाइस डेटा एकत्र नहीं करते। विशेष रूप से, Off-Grid Hike यह सब एकत्र या स्थानांतरित नहीं करता:</p>
+        <ul>
+          <li>आपका नाम, ईमेल पता, फ़ोन नंबर या डाक पता;</li>
+          <li>Apple खाते का विवरण या भुगतान जानकारी;</li>
+          <li>सटीक या अनुमानित लोकेशन, GPS ट्रैक, ऊँचाई या बैरोमीटर रीडिंग;</li>
+          <li>फ़ोटो, वेपॉइंट, नोट्स या यात्रा इतिहास;</li>
+          <li>डिवाइस पहचानकर्ता, विज्ञापन पहचानकर्ता या IP पते;</li>
+          <li>उपयोग आँकड़े, एनालिटिक्स इवेंट, क्रैश लॉग या डायग्नोस्टिक्स;</li>
+          <li>संपर्क, कैलेंडर, स्वास्थ्य डेटा, माइक्रोफ़ोन या कैमरा सामग्री।</li>
+        </ul>
+        <p>चूँकि कोई डेटा एकत्र नहीं होता, बेचने, साझा करने या प्रकट करने के लिए हमारे पास कुछ नहीं है। App Store पर Off-Grid Hike का प्राइवेसी लेबल <strong>“कोई डेटा एकत्र नहीं”</strong> है।</p>
+        <h3>इस वेबसाइट के बारे में</h3>
+        <p>यह साइट स्थिर HTML फ़ाइलों का संग्रह है। यह कुकी नहीं सेट करती, एनालिटिक्स नहीं चलाती, और कोई बाहरी फ़ॉन्ट, स्क्रिप्ट या चित्र लोड नहीं करती। आपके ब्राउज़र में केवल आपकी भाषा-पसंद सहेजी जाती है, localStorage में <code>baroline-lang</code> कुंजी के रूप में; वह आपके डिवाइस पर रहती है और हमें कभी नहीं भेजी जाती।</p>
+      </section>
+      <section>
+        <h2><span class="n">04</span>अनुमतियाँ और उनका कारण</h2>
+        <p>Off-Grid Hike केवल वही अनुमतियाँ माँगता है जो रिकॉर्डिंग के लिए ज़रूरी हैं:</p>
+        <ul>
+          <li><strong>लोकेशन — “ऐप इस्तेमाल के दौरान”, और सक्रिय रिकॉर्डिंग के दौरान बैकग्राउंड लोकेशन।</strong> हाइक 6–10 घंटे तक चल सकती है और स्क्रीन बंद रहती है, इसलिए ट्रैक लगातार रिकॉर्ड होना चाहिए। लोकेशन का उपयोग ट्रैक बनाने और ऊँचाई का एंकर तय करने के लिए होता है; यह कभी डिवाइस से बाहर नहीं जाती।</li>
+          <li><strong>मोशन और फ़िटनेस — iPhone के बैरोमीटर (दबाव और सापेक्ष ऊँचाई) को पढ़ने के लिए ज़रूरी।</strong> इसका उपयोग केवल सक्रिय रिकॉर्डिंग के दौरान होता है।</li>
+          <li><strong>Face ID / पासकोड — वैकल्पिक ऐप लॉक।</strong> Face ID को पूरी तरह iOS संभालता है। ऐप को केवल सफलता या विफलता का नतीजा मिलता है और वह बायोमेट्रिक डेटा कभी नहीं देखता, जो डिवाइस से बाहर नहीं जाता।</li>
+        </ul>
+        <p>आप iOS सेटिंग्स में कभी भी कोई अनुमति बदल या हटा सकते हैं। यदि लोकेशन या मोशन की अनुमति नहीं दी गई, तो रिकॉर्डिंग और दबाव-आधारित ऊँचाई काम नहीं कर सकती; ऐप आपको स्पष्ट रूप से बताएगा, कोई रीडिंग गढ़ेगा नहीं।</p>
+      </section>
+      <section>
+        <h2><span class="n">05</span>डेटा कहाँ रहता है</h2>
+        <p>रिकॉर्डिंग, वेपॉइंट, फ़ोटो और सेटिंग्स आपके iPhone पर ऐप के निजी सैंडबॉक्स में रहते हैं। iOS इस कंटेनर को फ़ाइल एन्क्रिप्शन और, सक्षम होने पर, आपके डिवाइस पासकोड से सुरक्षित रखता है। हम ऐसा कोई सर्वर नहीं चलाते जो आपका डेटा प्राप्त करे, और हमें कोई प्रति नहीं मिलती। ऐप इस डेटा को iCloud में सिंक नहीं करता और तीसरे पक्ष के साथ साझा नहीं करता। ऐप हटाने पर उसका सैंडबॉक्स और उसका सारा डेटा हट जाता है; इसे वापस नहीं लाया जा सकता। जो फ़ाइलें रखनी हों, उन्हें ऐप हटाने से पहले निर्यात कर लें।</p>
+      </section>
+      <section>
+        <h2><span class="n">06</span>बैकअप</h2>
+        <p>ऐप अपनी रिकॉर्डिंग फ़ाइलों पर <code>isExcludedFromBackup</code> चिह्न लगाता है, ताकि iOS उन्हें डिवाइस बैकअप से बाहर रखे। सचाई यह है: iCloud डिवाइस बैकअप iOS और आपकी iCloud सेटिंग्स बनाते और नियंत्रित करते हैं, ऐप नहीं। हम यह गारंटी नहीं दे सकते कि iOS, भविष्य का कोई सिस्टम संस्करण या तीसरे पक्ष का बैकअप टूल इस चिह्न को कैसे संभालेगा; और ऐसा बैकअप जिसमें पहले से ऐप का डेटा है, हमारे नियंत्रण से बाहर है। यदि आप चाहते हैं कि ट्रैक सख़्ती से डिवाइस पर ही रहें, तो इस iPhone का iCloud बैकअप बंद करें (या ऐप को बैकअप से बाहर रखें) और अपनी GPX/CSV फ़ाइलें ख़ुद सहेजें। यदि आप बैकअप पर निर्भर हैं, तो निर्यात करें और जाँचें।</p>
+      </section>
+      <section>
+        <h2><span class="n">07</span>कोई स्टोर नहीं, कोई खाता नहीं</h2>
+        <p>Off-Grid Hike में कोई स्टोर नहीं है और ख़रीदने के लिए कुछ नहीं। न ऐप के भीतर कोई शुल्क है, न आवर्ती फ़ीस, और न कोई खाता: आप साइन इन नहीं करते, आपसे दोबारा भुगतान नहीं माँगा जाता, और बहाल करने के लिए कुछ नहीं है। ऐप किसी भी तरह का नेटवर्क अनुरोध नहीं करता — न HTTP, न एनालिटिक्स, न क्रैश रिपोर्टिंग, और न तीसरे पक्ष का SDK। हर सुविधा पहली बार खोलने से ही शामिल है।</p>
+      </section>
+      <section>
+        <h2><span class="n">08</span>बच्चे</h2>
+        <p>Off-Grid Hike की आयु रेटिंग 4+ है और यह सामान्य दर्शकों के लिए उपयुक्त है। यह बच्चों के लिए नहीं बनाया गया है, और चूँकि यह कोई डेटा एकत्र नहीं करता, हम बच्चों या किसी और से जानबूझकर व्यक्तिगत जानकारी एकत्र नहीं करते। इसमें खाते, विज्ञापन, सोशल सुविधाएँ या ऐप के भीतर ख़रीदने की कोई चीज़ नहीं है। माता-पिता स्क्रीन टाइम से डिवाइस पर App Store गतिविधि संभाल सकते हैं।</p>
+      </section>
+      <section>
+        <h2><span class="n">09</span>बदलाव</h2>
+        <p>ऐप या क़ानून में बदलाव होने पर हम इस नीति को अपडेट कर सकते हैं। पृष्ठ के ऊपर प्रभावी तिथि और संस्करण बदल जाएगा, और पिछला संस्करण उस तिथि से लागू नहीं रहेगा। यदि बदलाव महत्वपूर्ण है, तो हम उसे लागू होने से पहले इस पृष्ठ पर उजागर करेंगे। चूँकि हम संपर्क विवरण एकत्र नहीं करते, हम आपको ईमेल से सूचित नहीं कर सकते; कृपया यह पृष्ठ देखते रहें। प्रभावी तिथि के बाद ऐप का उपयोग जारी रखने का अर्थ है कि आप अद्यतन नीति स्वीकार करते हैं।</p>
+      </section>
+      <section>
+        <h2><span class="n">10</span>संपर्क</h2>
+        <p>इस नीति या Off-Grid Hike में गोपनीयता के बारे में सवाल हैं? <a href="mailto:593891991@qq.com">593891991@qq.com</a> पर ईमेल करें। हम हर संदेश पढ़ते हैं। चूँकि Off-Grid Hike में कोई स्टोर या खाता नहीं है, हम बिलिंग से जुड़ी कोई जानकारी नहीं देख सकते; App Store से जुड़े मामलों में Apple Support मदद कर सकता है। यह नीति पाँच भाषाओं में प्रकाशित है; सभी संस्करणों का अर्थ समान होना चाहिए, और यदि कोई अंतर दिखे तो हमें बताएँ ताकि हम उसे ठीक कर सकें।</p>
+      </section>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== العربية ============================== -->
+<section class="page" lang="ar" dir="rtl">
+  <p class="lang-marker">العربية</p>
+  <div class="wrap">
+    <div class="page-head">
+      <p class="eyebrow"><span class="dot" aria-hidden="true"></span>قانوني · الخصوصية</p>
+      <h1>سياسة الخصوصية</h1>
+      <p class="meta">تاريخ النفاذ: <time datetime="2026-11-26">26 نوفمبر 2026</time> · الإصدار 1.0</p>
+    </div>
+    <div class="summary">
+      <p><strong>الخلاصة:</strong> لا يجمع Off-Grid Hike أي بيانات. لا يحتوي التطبيق على شيفرة اتصال بالشبكة، ولا تحليلات، ولا تقارير أعطال، ولا إعلانات، ولا تتبّع، ولا أي SDK من طرف ثالث. كل ما تسجّله يبقى في التخزين الخاص للتطبيق على iPhone.</p>
+    </div>
+    <div class="legal">
+      <section>
+        <h2><span class="n">01</span>من نحن</h2>
+        <p>Off-Grid Hike (断网徒步) تطبيق iOS مستقل طوّره ونشره المطوّر الفرد Zhang Xiao. في هذه السياسة، يعني «نحن» مطوّر Off-Grid Hike، ويعني «التطبيق» Off-Grid Hike لنظام iPhone، ويعني «أنت» الشخص الذي يستخدم التطبيق. للتواصل: <a href="mailto:593891991@qq.com">593891991@qq.com</a>.</p>
+      </section>
+      <section>
+        <h2><span class="n">02</span>ماذا يفعل التطبيق</h2>
+        <p>Off-Grid Hike مقياس ارتفاع بارومتري ومسجّل رحلات للمشي دون اتصال. يستخدم بارومتر iPhone وGPS ومستشعرات الحركة لعرض الارتفاع الحالي وضغط الهواء والسرعة العمودية، وليسجّل مسارًا أثناء سيرك. يمكنه حفظ الرحلات، وإضافة نقاط طريق، وإرفاق الصور التي تضيفها، وتصدير البيانات بصيغة CSV أو GPX أو حزمة مشفّرة. لا يحتوي على متجر، ولا نظام حسابات، ولا ميزات اجتماعية، ولا محتوى ينشئه المستخدمون.</p>
+      </section>
+      <section>
+        <h2><span class="n">03</span>ما البيانات التي نجمعها — لا شيء</h2>
+        <p>لا نجمع أي بيانات شخصية أو بيانات جهاز. وعلى وجه التحديد، لا يجمع Off-Grid Hike ولا ينقل:</p>
+        <ul>
+          <li>اسمك أو بريدك الإلكتروني أو رقم هاتفك أو عنوانك البريدي؛</li>
+          <li>تفاصيل حساب Apple أو معلومات الدفع؛</li>
+          <li>الموقع الدقيق أو التقريبي أو مسارات GPS أو الارتفاع أو قراءات البارومتر؛</li>
+          <li>الصور أو نقاط الطريق أو الملاحظات أو سجل الرحلات؛</li>
+          <li>معرّفات الجهاز أو المعرّفات الإعلانية أو عناوين IP؛</li>
+          <li>إحصاءات الاستخدام أو أحداث التحليلات أو سجلات الأعطال أو التشخيصات؛</li>
+          <li>جهات الاتصال أو التقويم أو بيانات الصحة أو محتوى الميكروفون أو الكاميرا.</li>
+        </ul>
+        <p>بما أنه لا تُجمع أي بيانات، فلا يوجد ما يمكننا بيعه أو مشاركته أو الإفصاح عنه. ملصق الخصوصية الخاص بـOff-Grid Hike في App Store هو <strong>«لا تُجمع بيانات»</strong>.</p>
+        <h3>عن هذا الموقع</h3>
+        <p>هذا الموقع مجموعة ملفات HTML ثابتة. لا يضع ملفات تعريف ارتباط، ولا يشغّل تحليلات، ولا يحمّل خطوطًا أو نصوصًا برمجية أو صورًا خارجية. الشيء الوحيد المحفوظ في متصفحك هو تفضيل اللغة، في localStorage تحت المفتاح <code>baroline-lang</code>؛ يبقى على جهازك ولا يُرسل إلينا أبدًا.</p>
+      </section>
+      <section>
+        <h2><span class="n">04</span>الأذونات وأسبابها</h2>
+        <p>لا يطلب Off-Grid Hike إلا ما يحتاجه التسجيل:</p>
+        <ul>
+          <li><strong>الموقع — «أثناء استخدام التطبيق»، إضافة إلى الموقع في الخلفية أثناء وجود تسجيل نشط.</strong> قد تستمر الرحلة من 6 إلى 10 ساعات والشاشة مقفلة، ويجب أن يستمر تسجيل المسار. يُستخدم الموقع لرسم المسار وتثبيت مرجع الارتفاع، ولا يغادر الجهاز أبدًا.</li>
+          <li><strong>الحركة واللياقة — لازمة لقراءة بارومتر iPhone</strong> (الضغط والارتفاع النسبي). تُستخدم فقط أثناء تسجيل نشط.</li>
+          <li><strong>Face ID / رمز المرور — قفل اختياري للتطبيق.</strong> يتولى iOS معالجة Face ID بالكامل. ولا يتلقى التطبيق إلا نتيجة نجاح أو فشل، ولا يرى البيانات الحيوية التي لا تغادر الجهاز.</li>
+        </ul>
+        <p>يمكنك تغيير أي إذن أو إلغاؤه في إعدادات iOS في أي وقت. إذا رُفض إذن الموقع أو الحركة، فلا يمكن للتسجيل أو ارتفاع الضغط أن يعمل؛ وسيخبرك التطبيق بذلك بدلًا من اختراع قراءة.</p>
+      </section>
+      <section>
+        <h2><span class="n">05</span>أين تُخزَّن البيانات</h2>
+        <p>تُخزَّن التسجيلات ونقاط الطريق والصور والإعدادات في المساحة الخاصة للتطبيق على iPhone. يحمي iOS هذه الحاوية بتشفير الملفات، وبرمز مرور الجهاز عند تفعيله. لا نشغّل أي خادم يتلقى بياناتك، ولا نتلقى أي نسخة. لا يزامن التطبيق هذه البيانات مع iCloud، ولا يشاركها مع أطراف ثالثة. حذف التطبيق يحذف مساحته وكل ما فيها، ولا يمكن التراجع عن ذلك. صدّر الملفات التي تريد الاحتفاظ بها قبل حذف التطبيق.</p>
+      </section>
+      <section>
+        <h2><span class="n">06</span>النسخ الاحتياطي</h2>
+        <p>يضع التطبيق على ملفات التسجيل علامة <code>isExcludedFromBackup</code> ليتجاوزها iOS في نسخ الجهاز الاحتياطية. وللتوضيح بأمانة: نسخ iCloud الاحتياطية ينشئها ويتحكم بها iOS وإعدادات iCloud لديك، لا التطبيق. لا يمكننا ضمان كيفية تعامل iOS أو إصدار نظام مستقبلي أو أداة نسخ احتياطي من طرف ثالث مع هذه العلامة، كما أن أي نسخة تحتوي مسبقًا على بيانات التطبيق خارج سيطرتنا. إذا أردت أن تبقى مساراتك على الجهاز حصرًا، فاوقف نسخ iCloud الاحتياطي لهذا الـiPhone (أو استبعد التطبيق)، واحتفظ بتصديرات GPX/CSV الخاصة بك. وإذا كنت تعتمد على النسخ الاحتياطي، فصدّر بياناتك وتحقق منها.</p>
+      </section>
+      <section>
+        <h2><span class="n">07</span>لا متجر ولا حساب</h2>
+        <p>لا يوجد في Off-Grid Hike متجر، ولا شيء تشتريه. لا رسوم داخل التطبيق، ولا رسوم متكررة، ولا حساب: لا تسجّل الدخول، ولا يُطلب منك الدفع مرة أخرى، ولا يوجد ما تستعيده. ولا يجري التطبيق أي طلب عبر الشبكة — لا HTTP، ولا تحليلات، ولا تقارير أعطال، ولا أي SDK من طرف ثالث. وكل الميزات مشمولة منذ أول فتح.</p>
+      </section>
+      <section>
+        <h2><span class="n">08</span>الأطفال</h2>
+        <p>تصنيف Off-Grid Hike العمري هو 4+ وهو مناسب للجمهور العام. التطبيق غير موجّه للأطفال، وبما أنه لا يجمع أي بيانات، فإننا لا نجمع عن قصد معلومات شخصية من الأطفال أو من أي شخص آخر. لا توجد حسابات، ولا إعلانات، ولا ميزات اجتماعية، ولا شيء تشتريه داخل التطبيق. ويمكن للوالدين إدارة نشاط App Store على الجهاز عبر وقت الشاشة.</p>
+      </section>
+      <section>
+        <h2><span class="n">09</span>التغييرات</h2>
+        <p>قد نحدّث هذه السياسة إذا تغيّر التطبيق أو القانون. سيتغير تاريخ النفاذ والإصدار في أعلى الصفحة، ولن يسري الإصدار السابق من ذلك التاريخ. وإذا كان التغيير جوهريًا، فسنبرزه في هذه الصفحة قبل نفاذه. وبما أننا لا نجمع بيانات تواصل، لا يمكننا إبلاغك بالتغييرات بالبريد الإلكتروني؛ فيرجى مراجعة هذه الصفحة. استمرارك في استخدام التطبيق بعد تاريخ النفاذ يعني قبولك للسياسة المحدّثة.</p>
+      </section>
+      <section>
+        <h2><span class="n">10</span>التواصل</h2>
+        <p>هل لديك أسئلة عن هذه السياسة أو عن الخصوصية في Off-Grid Hike؟ راسلنا على <a href="mailto:593891991@qq.com">593891991@qq.com</a>. نقرأ كل رسالة. وبما أنه لا يوجد في Off-Grid Hike متجر ولا حساب، لا يمكننا الاطلاع على أي أمر يتعلق بالفواتير؛ ولمسائل App Store يمكن لدعم Apple مساعدتك. تُنشر هذه السياسة بخمس لغات؛ ويُفترض أن تكون النسخ متكافئة في المعنى، وإذا لاحظت أي اختلاف فأخبرنا لنصحّحه.</p>
+      </section>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-inner">
+    <p class="foot-brand">Off-Grid Hike · 断网徒步</p>
+    <p class="foot-note"><span class="i18n" lang="en">Offline by design. No accounts, no tracking, no cookies.</span><span class="i18n" lang="zh-Hans">离线设计。没有账号，没有追踪，没有 Cookie。</span><span class="i18n" lang="es">Diseñada para funcionar sin conexión. Sin cuentas, sin rastreo, sin cookies.</span><span class="i18n" lang="hi">ऑफ़लाइन काम करने के लिए बना। कोई खाता नहीं, कोई ट्रैकिंग नहीं, कोई कुकी नहीं।</span><span class="i18n" lang="ar">مصمّم ليعمل دون اتصال. لا حسابات، ولا تتبّع، ولا ملفات تعريف ارتباط.</span></p>
+    <p class="foot-links">
+      <a href="privacy.html"><span class="i18n" lang="en">Privacy</span><span class="i18n" lang="zh-Hans">隐私</span><span class="i18n" lang="es">Privacidad</span><span class="i18n" lang="hi">गोपनीयता</span><span class="i18n" lang="ar">الخصوصية</span></a>
+      <a href="support.html"><span class="i18n" lang="en">Support</span><span class="i18n" lang="zh-Hans">支持</span><span class="i18n" lang="es">Ayuda</span><span class="i18n" lang="hi">सहायता</span><span class="i18n" lang="ar">الدعم</span></a>
+      <a href="terms.html"><span class="i18n" lang="en">Terms</span><span class="i18n" lang="zh-Hans">条款</span><span class="i18n" lang="es">Términos</span><span class="i18n" lang="hi">शर्तें</span><span class="i18n" lang="ar">الشروط</span></a>
+      <a href="mailto:593891991@qq.com">593891991@qq.com</a>
+    </p>
+    <p class="foot-copy">© 2026 Off-Grid Hike · 断网徒步</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var root = document.documentElement;
+  var buttons = document.querySelectorAll("[data-set-lang]");
+  var meta = {
+    en: { t: "Privacy Policy — Off-Grid Hike", d: "Off-Grid Hike's privacy policy: no data collection, no networking, no tracking. Location and barometer data stay on your device." },
+    "zh-Hans": { t: "隐私政策 — Off-Grid Hike 断网徒步", d: "断网徒步的隐私政策：不收集数据，不联网，不追踪。位置与气压数据只留在你的设备上。" },
+    es: { t: "Política de privacidad — Off-Grid Hike", d: "Política de privacidad de Off-Grid Hike: sin recopilación de datos, sin red y sin rastreo. La ubicación y el barómetro se quedan en tu dispositivo." },
+    hi: { t: "गोपनीयता नीति — Off-Grid Hike", d: "Off-Grid Hike की गोपनीयता नीति: कोई डेटा संग्रह नहीं, कोई नेटवर्क नहीं, कोई ट्रैकिंग नहीं। लोकेशन और बैरोमीटर डेटा आपके डिवाइस पर ही रहते हैं।" },
+    ar: { t: "سياسة الخصوصية — Off-Grid Hike", d: "سياسة خصوصية Off-Grid Hike: لا جمع للبيانات، ولا اتصال بالشبكة، ولا تتبّع. تبقى بيانات الموقع والبارومتر على جهازك." }
+  };
+  function sync(lang) {
+    root.lang = lang;
+    root.setAttribute("data-lang", lang);
+    root.dir = lang === "ar" ? "rtl" : "ltr";
+    for (var i = 0; i < buttons.length; i++) {
+      buttons[i].setAttribute("aria-pressed", buttons[i].getAttribute("data-set-lang") === lang ? "true" : "false");
+    }
+    if (meta[lang]) {
+      document.title = meta[lang].t;
+      var md = document.querySelector('meta[name="description"]');
+      if (md) { md.setAttribute("content", meta[lang].d); }
+    }
+    try { localStorage.setItem("baroline-lang", lang); } catch (e) {}
+    try {
+      var u = new URL(location.href);
+      if (lang === "en") { u.searchParams.delete("lang"); } else { u.searchParams.set("lang", lang); }
+      history.replaceState(null, "", u.href);
+    } catch (e) {}
+  }
+  for (var i = 0; i < buttons.length; i++) {
+    buttons[i].addEventListener("click", function () { sync(this.getAttribute("data-set-lang")); });
+  }
+  sync(root.getAttribute("data-lang") || "en");
+})();
+</script>
+</body>
+</html>

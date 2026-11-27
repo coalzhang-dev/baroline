@@ -1,0 +1,912 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0b0f12">
+<title>Support &amp; FAQ — Off-Grid Hike</title>
+<meta name="description" content="Off-Grid Hike support: altitude drift, offline GPS, anchors, exports, battery, offline recording and data deletion — answered for hikers.">
+<script>
+(function () {
+  var langs = ["en", "zh-Hans", "es", "hi", "ar"], q, saved = null;
+  try { q = new URLSearchParams(location.search).get("lang"); } catch (e) { q = null; }
+  try { saved = localStorage.getItem("baroline-lang"); } catch (e) {}
+  var lang = langs.indexOf(q) > -1 ? q : (langs.indexOf(saved) > -1 ? saved : "en");
+  var root = document.documentElement;
+  root.lang = lang;
+  root.setAttribute("data-lang", lang);
+  root.dir = lang === "ar" ? "rtl" : "ltr";
+})();
+</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a class="skip" href="#main"><span class="i18n" lang="en">Skip to content</span><span class="i18n" lang="zh-Hans">跳到正文</span><span class="i18n" lang="es">Saltar al contenido</span><span class="i18n" lang="hi">मुख्य सामग्री पर जाएँ</span><span class="i18n" lang="ar">تخطَّ إلى المحتوى</span></a>
+
+<header class="site-head">
+  <div class="wrap head-bar">
+    <a class="brand" href="index.html" aria-label="Off-Grid Hike — home">
+      <span class="brand-glyph" aria-hidden="true"></span>
+      <span>Off-Grid Hike <span class="brand-cn">断网徒步</span></span>
+    </a>
+    <div class="langs" role="group" aria-label="Language / 语言 / Idioma / भाषा / اللغة">
+      <button type="button" data-set-lang="en" lang="en" aria-pressed="true">English</button>
+      <button type="button" data-set-lang="zh-Hans" lang="zh-Hans" aria-pressed="false">简体中文</button>
+      <button type="button" data-set-lang="es" lang="es" aria-pressed="false">Español</button>
+      <button type="button" data-set-lang="hi" lang="hi" aria-pressed="false">हिन्दी</button>
+      <button type="button" data-set-lang="ar" lang="ar" aria-pressed="false">العربية</button>
+    </div>
+  </div>
+  <div class="wrap nav-bar">
+    <nav class="nav" aria-label="Primary">
+      <a href="index.html"><span class="i18n" lang="en">Home</span><span class="i18n" lang="zh-Hans">首页</span><span class="i18n" lang="es">Inicio</span><span class="i18n" lang="hi">मुख्य पृष्ठ</span><span class="i18n" lang="ar">الرئيسية</span></a>
+      <a href="privacy.html"><span class="i18n" lang="en">Privacy</span><span class="i18n" lang="zh-Hans">隐私</span><span class="i18n" lang="es">Privacidad</span><span class="i18n" lang="hi">गोपनीयता</span><span class="i18n" lang="ar">الخصوصية</span></a>
+      <a href="support.html" aria-current="page"><span class="i18n" lang="en">Support</span><span class="i18n" lang="zh-Hans">支持</span><span class="i18n" lang="es">Ayuda</span><span class="i18n" lang="hi">सहायता</span><span class="i18n" lang="ar">الدعم</span></a>
+      <a href="terms.html"><span class="i18n" lang="en">Terms</span><span class="i18n" lang="zh-Hans">条款</span><span class="i18n" lang="es">Términos</span><span class="i18n" lang="hi">शर्तें</span><span class="i18n" lang="ar">الشروط</span></a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+
+<!-- ============================== ENGLISH ============================== -->
+<section class="page" lang="en">
+  <p class="lang-marker">English</p>
+  <div class="wrap">
+    <div class="page-head">
+      <p class="eyebrow"><span class="dot" aria-hidden="true"></span>Help · FAQ</p>
+      <h1>Support &amp; FAQ</h1>
+      <p class="lead">Off-Grid Hike is a small instrument with a long memory for mountains. Below are the fourteen questions hikers ask us most; if yours is not here, write to us.</p>
+      <p class="meta">Off-Grid Hike 1.x · iOS 17 or later</p>
+    </div>
+
+    <div class="faq-group">
+      <h2>Recording &amp; accuracy</h2>
+
+      <details class="faq">
+        <summary>Why does the altitude drift inside a cabin or a car?</summary>
+        <div class="faq-a">
+          <p>A barometric altimeter measures air pressure, then converts it to height. A sealed car or a pressurised cabin is not the open atmosphere: opening a door, air conditioning, the ventilation system and temperature changes all move the local pressure, and the app shows that as altitude drift. Expect tens of metres, not centimetres.</p>
+          <p>GPS fusion damps the spikes during a recording, but no pressure sensor can see through a closed cabin. Inside a vehicle or an aircraft, read the altitude as a relative change, not as your true elevation.</p>
+        </div>
+      </details>
+
+      <details class="faq">
+        <summary>Why does the first GPS fix take 30–60 seconds offline?</summary>
+        <div class="faq-a">
+          <p>A GPS receiver needs a clear view of the sky and a current satellite almanac. With mobile data, iOS can fetch assistance data; offline, the chip has to decode the almanac from the satellites themselves. In open sky that usually takes 30–60 seconds, and longer under trees, in a steep valley or against a wall.</p>
+          <p>Stand still, hold the phone clear of metal, and start Off-Grid Hike before you leave the trailhead. After the first fix, track points arrive quickly; only a long gap or a long journey triggers a cold start again.</p>
+        </div>
+      </details>
+
+      <details class="faq">
+        <summary>Why does absolute altitude need an anchor, and how do the three anchor modes differ?</summary>
+        <div class="faq-a">
+          <p>Pressure tells you how the air changed, not how high you are. Weather systems move the whole pressure column, so an unanchored pressure altitude can be off by 50–150 m or more. An anchor is a known height at a known moment. Off-Grid Hike offers three modes:</p>
+          <ul>
+            <li><strong>GPS anchor</strong> — uses the current GPS altitude as the reference. No map or trail sign is needed; accuracy is typically 10–30 m in open sky. It is the fastest to set and a good choice when you start walking immediately.</li>
+            <li><strong>Known elevation</strong> — you enter the spot height from a map, a trail sign or a survey marker. This is the most accurate option (a few metres) when you are certain of the point.</li>
+            <li><strong>Carry over the previous trip</strong> — for a continuation on the same day: the trip starts at the altitude the last one ended on, so a lunch stop does not reset the datum. Useful when you walked on from where you stopped.</li>
+          </ul>
+          <p>After anchoring, relative changes stay reliable for hours. Re-anchor when the weather changes by several hPa, or when a known point disagrees with the app.</p>
+        </div>
+      </details>
+
+      <details class="faq">
+        <summary>What should I do if my device has no barometer?</summary>
+        <div class="faq-a">
+          <p>Every iPhone that can run iOS 17 has a barometer, so a missing barometer usually means a hardware fault, or an iPad running the iPhone app. If the app reports the sensor as unavailable: restart the iPhone, check Settings → Privacy &amp; Security → Motion &amp; Fitness, install the latest iOS update, and test again indoors in a normal environment.</p>
+          <p>If it still fails, the sensor may need Apple service. Off-Grid Hike will not invent a pressure altitude without a pressure reading, so pressure-dependent screens will stay unavailable until the sensor works again.</p>
+        </div>
+      </details>
+
+      <details class="faq">
+        <summary>Does recording continue when the screen is locked?</summary>
+        <div class="faq-a">
+          <p>Yes, while a recording is active and background location has been allowed. With the screen locked or another app open, iOS keeps delivering location and motion updates, so the track and the pressure series continue.</p>
+          <p>iOS can still pause or terminate a backgrounded app when memory runs out, and force-quitting the app stops recording: checkpoint recovery covers the first case, not the second. Stop the recording when you finish, so the app is not left running for the rest of the day.</p>
+        </div>
+      </details>
+
+      <details class="faq">
+        <summary>Why is there a gap after the phone kills the app?</summary>
+        <div class="faq-a">
+          <p>iOS may terminate a backgrounded app when memory runs out, and a force-quit always stops it. Off-Grid Hike checkpoints the current track to disk while recording, so the trip survives a kill, but the last few seconds after the final checkpoint are lost. The gap also lasts until you reopen the app, because a terminated app is not recording.</p>
+          <p>Reopen Off-Grid Hike, recover the trip, continue if needed, then save. To reduce the risk: do not force-quit during a hike, keep Low Power Mode off, and avoid opening many memory-hungry camera or navigation apps.</p>
+        </div>
+      </details>
+    </div>
+
+    <div class="faq-group">
+      <h2>Tracks, maps &amp; export</h2>
+
+      <details class="faq">
+        <summary>Why does the track page show a grid instead of a map?</summary>
+        <div class="faq-a">
+          <p>Off-Grid Hike has no networking code, so it cannot download map tiles, and bundling offline maps would make the app very large. The track is drawn on a local metric grid with scale, distance and north marked, so you can read the shape and length of the route without a map.</p>
+          <p>To see the same track on a real map, export GPX and open it in a mapping app. The grid is a deliberate trade-off for privacy and size, not a failed download; nothing is missing from your recording.</p>
+        </div>
+      </details>
+
+      <details class="faq">
+        <summary>How do I export GPX and open it in Garmin BaseCamp, Google Earth or Strava?</summary>
+        <div class="faq-a">
+          <p>Open the trip, choose Export, then GPX 1.1. The file is created in the app and handed to the iOS share sheet; save it to Files or send it to another app.</p>
+          <ul>
+            <li><strong>Garmin BaseCamp:</strong> File → Import into My Collection, then open the track.</li>
+            <li><strong>Google Earth:</strong> File → Open and select the .gpx file. For Google Earth on the web, convert the .gpx to KML first, for example with Garmin BaseCamp.</li>
+            <li><strong>Strava:</strong> use the website, Upload activity → choose the GPX. The mobile app is mainly for recording.</li>
+          </ul>
+          <p>Menu names change between versions, but any app that reads GPX 1.1 will open the file. CSV and the AES-GCM encrypted package are exported the same way; every trip can use all three formats.</p>
+        </div>
+      </details>
+    </div>
+
+    <div class="faq-group">
+      <h2>Battery &amp; long days</h2>
+
+      <details class="faq">
+        <summary>How do I make the battery last an 8-hour recording?</summary>
+        <div class="faq-a">
+          <p>GPS is the biggest drain. Start fully charged or carry a power bank, and keep the screen off: a locked phone uses far less power than a chart left open. Lower the brightness, close other camera and navigation apps, and avoid streaming music over cellular. Airplane mode is fine for Off-Grid Hike but blocks emergency calls, so decide before you leave.</p>
+          <p>Cold weather hurts the battery — keep the phone in an inner pocket. A 6–10 hour recording is realistic on many iPhones, but battery age, temperature and GPS reception all matter. Test on a shorter hike first, and do not rely on the phone as your only navigation. If you use Low Power Mode, confirm first that recording continues.</p>
+        </div>
+      </details>
+    </div>
+
+    <div class="faq-group">
+      <h2>Offline use &amp; your data</h2>
+
+      <details class="faq">
+        <summary>Does Off-Grid Hike need an internet connection?</summary>
+        <div class="faq-a">
+          <p>No — not once, not ever. Off-Grid Hike contains no networking code: no HTTP requests, no analytics, no crash reporting, no ads and no third-party SDK. You can install it, put the iPhone in airplane mode and record a full trip without a signal.</p>
+          <p>There is no timer and no connection requirement: how long a recording can run depends only on the iPhone's available storage and battery. The first GPS fix can take longer without mobile data, because the chip has to decode the satellite almanac itself; after that, track points arrive quickly.</p>
+        </div>
+      </details>
+
+      <details class="faq">
+        <summary>Is there anything the app cannot do offline?</summary>
+        <div class="faq-a">
+          <p>Only things that inherently need the internet. Off-Grid Hike has no weather, no map tiles and no rescue or navigation service; the track view draws its own latitude/longitude grid precisely because downloading map tiles would require a network.</p>
+          <p>AirDrop is performed by iOS between the two devices. If they move out of range, iOS may fall back to an internet transfer; the app itself never uploads anything. Recordings are marked as excluded from backup, but iCloud device backup is created and controlled by iOS and your iCloud settings, so a backup may still contain app data. If a track must stay only on the phone, keep your own GPX/CSV export and turn off iCloud Backup for this device.</p>
+        </div>
+      </details>
+
+      <details class="faq">
+        <summary>How do I delete my data?</summary>
+        <div class="faq-a">
+          <p>Delete a single trip from its detail screen; delete all recordings from the app's settings; or delete the app, which removes its entire sandbox, including recordings, waypoints, photos and settings. There is no account and no server copy, so there is nothing else to delete remotely. Exported files saved to Files or another app must be deleted there.</p>
+          <p>If an iCloud or computer backup already contains the app's data, that backup is managed by iOS: see Settings → [your name] → iCloud → Manage Account Storage → Backups.</p>
+        </div>
+      </details>
+    </div>
+
+    <div class="faq-group">
+      <h2>Privacy &amp; contact</h2>
+
+      <details class="faq">
+        <summary>Does Off-Grid Hike upload my location or track?</summary>
+        <div class="faq-a">
+          <p>No. Off-Grid Hike contains no networking code: no HTTP client, no analytics, no crash reporting, no ads and no third-party SDK. Location, barometer readings, waypoints and photos stay in the app's sandbox on the iPhone.</p>
+          <p>The app makes no network requests of any kind, and there is no store or account inside it, so there is nothing to send anywhere. The App Store privacy label is Data Not Collected.</p>
+        </div>
+      </details>
+
+      <details class="faq">
+        <summary>How do I contact support?</summary>
+        <div class="faq-a">
+          <p>Email <a href="mailto:593891991@qq.com">593891991@qq.com</a>. Include your iPhone model, iOS version, Off-Grid Hike version, and what you were doing when the problem happened (for example, “8-hour recording, screen locked, Low Power Mode on”). That detail usually identifies the cause faster than a long description.</p>
+          <p>Do not send your Apple Account password or full payment details; we never need them. This is a small independent project, so replies can take a few days. Off-Grid Hike has no store and no account, so there is nothing billing-related we can look up; for App Store matters, Apple Support can help.</p>
+        </div>
+      </details>
+    </div>
+
+    <div class="contact-box">
+      <h2>Still stuck?</h2>
+      <p>Email us with your iPhone model, iOS version and app version. We read every message.</p>
+      <a class="mail" href="mailto:593891991@qq.com">593891991@qq.com</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== 简体中文 ============================== -->
+<section class="page" lang="zh-Hans">
+  <p class="lang-marker">简体中文</p>
+  <div class="wrap">
+    <div class="page-head">
+      <p class="eyebrow"><span class="dot" aria-hidden="true"></span>帮助 · 常见问题</p>
+      <h1>支持与常见问题</h1>
+      <p class="lead">断网徒步是一台小巧的仪表，却记得住很长的山路。下面列出徒步者最常问的十四个问题；如果没有你的答案，请写信给我们。</p>
+      <p class="meta">Off-Grid Hike 1.x · iOS 17 或更高版本</p>
+    </div>
+
+    <div class="faq-group">
+      <h2>记录与精度</h2>
+
+      <details class="faq">
+        <summary>为什么在车内或机舱里海拔会漂移？</summary>
+        <div class="faq-a">
+          <p>气压海拔仪测量的是空气压力，再换算成高度。关着门的汽车或增压机舱并不是自由大气：开门、空调、通风系统和温度变化都会改变局部气压，App 就会把它显示成海拔漂移，幅度可能是几十米，而不是几厘米。</p>
+          <p>记录时 GPS 融合会压住尖峰，但任何气压传感器都无法“看穿”密闭车厢。在车内或飞机上，请把海拔当作相对变化，而不是真实高程。</p>
+        </div>
+      </details>
+
+      <details class="faq">
+        <summary>为什么离线时首次 GPS 定位要 30–60 秒？</summary>
+        <div class="faq-a">
+          <p>GPS 接收机需要清晰的天空视野和最新的卫星星历。有移动数据时，iOS 可以下载辅助数据；离线时，芯片只能从卫星信号中自行解出星历。开阔天空下通常需要 30–60 秒，在树下、深谷或墙边会更久。</p>
+          <p>请站定，把手机拿离金属，并在离开登山口前就打开断网徒步。首次定位后，轨迹点会很快到来；只有长时间中断或长距离移动后，才需要再次冷启动。</p>
+        </div>
+      </details>
+
+      <details class="faq">
+        <summary>为什么绝对海拔需要锚点？三种锚点模式有什么区别？</summary>
+        <div class="faq-a">
+          <p>气压只能告诉你空气怎样变化，不能告诉你自己有多高。天气系统会移动整根气压柱，因此未经校准的气压海拔可能偏差 50–150 米甚至更多。锚点就是某一时刻的已知高度。断网徒步提供三种模式：</p>
+          <ul>
+            <li><strong>GPS 锚点</strong>——用当前 GPS 高度作为基准。不需要地图或路标；开阔天空下通常有 10–30 米精度。设置最快，适合一到登山口就出发的人。</li>
+            <li><strong>已知海拔</strong>——输入地图、路牌或测量标志上的地点高程。只要你确定所在位置，这是最准确的选项（误差几米）。</li>
+            <li><strong>沿用上次记录结束时的海拔</strong>——适合当天从上次停下的地方接着走：新记录直接从上一次结束的高度开始，中午吃饭休息不会把基准清零。</li>
+          </ul>
+          <p>设置锚点后，相对变化在数小时内都可靠。天气变化达到几个 hPa，或已知地点与 App 明显不符时，请重新校准。</p>
+        </div>
+      </details>
+
+      <details class="faq">
+        <summary>如果设备没有气压计怎么办？</summary>
+        <div class="faq-a">
+          <p>能运行 iOS 17 的 iPhone 都配有气压计，所以“没有气压计”通常意味着硬件故障，或是在 iPad 上运行 iPhone 版 App。如果 App 提示传感器不可用：重启 iPhone，检查“设置 → 隐私与安全性 → 运动与健身”，安装最新 iOS 更新，再在正常室内环境测试。</p>
+          <p>如果仍然失败，传感器可能需要 Apple 维修。没有气压读数时，断网徒步不会凭空编造气压海拔，依赖气压的界面会保持不可用。</p>
+        </div>
+      </details>
+
+      <details class="faq">
+        <summary>锁屏后还会继续记录吗？</summary>
+        <div class="faq-a">
+          <p>会，前提是记录正在进行，且已允许后台定位。屏幕锁定或切换到其他 App 时，iOS 会继续提供位置和运动更新，轨迹与气压序列都会继续。</p>
+          <p>但在内存紧张时，iOS 仍可能暂停或终止后台 App；强行退出 App 则会直接停止记录。检查点恢复能应对前一种情况，不能应对后一种。结束时请主动停止记录，不要让 App 空跑一整天。</p>
+        </div>
+      </details>
+
+      <details class="faq">
+        <summary>手机杀掉 App 后，记录为什么出现缺口？</summary>
+        <div class="faq-a">
+          <p>内存不足时 iOS 可能终止后台 App，强行退出则一定会停止它。断网徒步在记录过程中会不断把当前轨迹写入磁盘，所以行程能挺过一次终止，但最后一个检查点之后的几秒钟会丢失。缺口还会持续到你重新打开 App，因为已被终止的 App 不会继续记录。</p>
+          <p>重新打开断网徒步，恢复行程，必要时继续，然后保存。想减少风险：徒步中不要强行退出，关闭低电量模式，也别频繁打开占内存的相机或导航 App。</p>
+        </div>
+      </details>
+    </div>
+
+    <div class="faq-group">
+      <h2>轨迹、地图与导出</h2>
+
+      <details class="faq">
+        <summary>为什么轨迹页显示网格而不是地图？</summary>
+        <div class="faq-a">
+          <p>断网徒步没有联网代码，无法下载地图瓦片；把离线地图打包进 App 又会让体积变得很大。轨迹绘制在本地米制网格上，标有比例尺、距离和北向，因此不靠地图也能读出路线形状和长度。</p>
+          <p>想在真实地图上看同一条轨迹，请导出 GPX，再用地图 App 打开。网格是出于隐私和体积的刻意取舍，不是下载失败；你的记录没有缺失。</p>
+        </div>
+      </details>
+
+      <details class="faq">
+        <summary>如何导出 GPX，并在 Garmin BaseCamp、Google Earth 或 Strava 中打开？</summary>
+        <div class="faq-a">
+          <p>打开行程，选择“导出 → GPX 1.1”。文件在 App 内生成后交给 iOS 分享面板；可以存到“文件”，或发送给其他 App。</p>
+          <ul>
+            <li><strong>Garmin BaseCamp：</strong>文件 → 导入到“我的收藏”，再打开轨迹。</li>
+            <li><strong>Google Earth：</strong>文件 → 打开，选择 .gpx 文件。如果使用网页版 Google Earth，请先用 Garmin BaseCamp 等工具把 .gpx 转成 KML。</li>
+            <li><strong>Strava：</strong>请用网站，选择“上传活动 → 选择 GPX”；手机 App 主要用于记录。</li>
+          </ul>
+          <p>各版本菜单名称可能不同，但任何支持 GPX 1.1 的软件都能打开。CSV 和 AES-GCM 加密包也用同样的方式导出；每一趟行程都能使用全部三种格式。</p>
+        </div>
+      </details>
+    </div>
+
+    <div class="faq-group">
+      <h2>电池与长线记录</h2>
+
+      <details class="faq">
+        <summary>记录 8 小时，电池怎么撑住？</summary>
+        <div class="faq-a">
+          <p>GPS 是最耗电的部分。出发前充满电，或带上充电宝；尽量让屏幕保持关闭，锁屏比一直亮着图表省电得多。调低亮度，关掉其他相机和导航 App，避免用蜂窝网络听歌。飞行模式对断网徒步没问题，但会阻断紧急呼叫，出发前请自行权衡。</p>
+          <p>低温很伤电池，把手机放在贴身内袋。多数 iPhone 录 6–10 小时是现实的，但电池老化、温度和 GPS 信号都会影响结果。先用短途测试；不要把手机当作唯一的导航工具。启用低电量模式前，请先确认记录仍在继续。</p>
+        </div>
+      </details>
+    </div>
+
+    <div class="faq-group">
+      <h2>离线使用与数据</h2>
+
+      <details class="faq">
+        <summary>断网徒步需要联网吗？</summary>
+        <div class="faq-a">
+          <p>不需要——一次也不需要。断网徒步没有联网代码：没有 HTTP 请求，没有统计分析，没有崩溃上报，没有广告，也没有任何第三方 SDK。安装后把 iPhone 调成飞行模式，照样能完整记录一整趟行程。</p>
+          <p>记录没有时长限制，也不依赖网络：能录多久，只取决于 iPhone 的可用存储和电量。没有移动数据时，首次 GPS 定位可能更久，因为芯片要自行解出卫星星历；首次定位后，轨迹点就会很快到来。</p>
+        </div>
+      </details>
+
+      <details class="faq">
+        <summary>有什么事情是离线做不到的？</summary>
+        <div class="faq-a">
+          <p>只有那些本质上需要互联网的事情。断网徒步没有天气、没有地图瓦片，也没有救援或导航服务；轨迹页自己绘制经纬度网格，正是因为下载地图瓦片必须联网。</p>
+          <p>AirDrop 由 iOS 在两台设备之间完成；如果两台设备离开彼此的范围，iOS 可能改用互联网传输——App 本身从不上传任何内容。记录文件标记为不参与备份，但 iCloud 设备备份由 iOS 和你的 iCloud 设置创建与控制，所以备份里仍可能含有 App 数据。如果某条轨迹必须只留在手机上，请自行保存 GPX/CSV 导出，并关闭这台设备的 iCloud 备份。</p>
+        </div>
+      </details>
+
+      <details class="faq">
+        <summary>如何删除我的数据？</summary>
+        <div class="faq-a">
+          <p>在行程详情页删除单次行程；在 App 设置中删除全部记录；或直接删除 App，这会移除整个沙盒，包括记录、航点、照片和设置。没有账号，也没有服务器副本，因此没有其他需要远程删除的内容。已导出到“文件”或其他 App 的文件，需要在那边自行删除。</p>
+          <p>如果 iCloud 或电脑备份中已经包含 App 数据，该备份由 iOS 管理：请查看“设置 → [你的姓名] → iCloud → 管理账户存储空间 → 备份”。</p>
+        </div>
+      </details>
+    </div>
+
+    <div class="faq-group">
+      <h2>隐私与联系</h2>
+
+      <details class="faq">
+        <summary>断网徒步会上传我的位置或轨迹吗？</summary>
+        <div class="faq-a">
+          <p>不会。断网徒步没有联网代码：没有 HTTP 客户端，没有统计分析，没有崩溃上报，没有广告，也没有第三方 SDK。位置、气压读数、航点和照片都留在 iPhone 上 App 的沙盒里。</p>
+          <p>App 不发起任何网络请求，里面也没有商店或账号，因此没有任何内容需要发送。App Store 隐私标签为“未收集数据”。</p>
+        </div>
+      </details>
+
+      <details class="faq">
+        <summary>如何联系支持？</summary>
+        <div class="faq-a">
+          <p>发邮件至 <a href="mailto:593891991@qq.com">593891991@qq.com</a>。请附上 iPhone 型号、iOS 版本、断网徒步版本，以及出问题时你正在做什么（例如“8 小时记录、锁屏、开启低电量模式”）。这些细节通常比长篇描述更快定位原因。</p>
+          <p>不要发送 Apple 账户密码或完整支付信息，我们永远不需要。这是一个小型独立项目，回复可能需要几天。断网徒步没有商店，也没有账号，我们无法查询与 App Store 相关的事项；如需 App Store 支持，请联系 Apple。</p>
+        </div>
+      </details>
+    </div>
+
+    <div class="contact-box">
+      <h2>还没解决？</h2>
+      <p>来信请附上 iPhone 型号、iOS 版本和 App 版本。每一封邮件我们都会读。</p>
+      <a class="mail" href="mailto:593891991@qq.com">593891991@qq.com</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== ESPAÑOL ============================== -->
+<section class="page" lang="es">
+  <p class="lang-marker">Español</p>
+  <div class="wrap">
+    <div class="page-head">
+      <p class="eyebrow"><span class="dot" aria-hidden="true"></span>Ayuda · FAQ</p>
+      <h1>Ayuda y preguntas frecuentes</h1>
+      <p class="lead">Off-Grid Hike es un instrumento pequeño con buena memoria para las montañas. Abajo están las respuestas a las catorce preguntas que más nos hacen los senderistas; si la tuya no aparece, escríbenos.</p>
+      <p class="meta">Off-Grid Hike 1.x · iOS 17 o posterior</p>
+    </div>
+
+    <div class="faq-group">
+      <h2>Grabación y precisión</h2>
+
+      <details class="faq">
+        <summary>¿Por qué se desvía la altitud dentro de un coche o de una cabina?</summary>
+        <div class="faq-a">
+          <p>Un altímetro barométrico mide la presión del aire y la convierte en altura. Un coche cerrado o una cabina presurizada no son atmósfera libre: abrir una puerta, el aire acondicionado, la ventilación y los cambios de temperatura alteran la presión local, y la app lo muestra como una desviación de altitud. Puede ser de decenas de metros, no de centímetros.</p>
+          <p>La fusión con GPS suaviza los picos durante una grabación, pero ningún sensor de presión puede «ver» a través de un habitáculo cerrado. Dentro de un vehículo o de un avión, lee la altitud como un cambio relativo, no como tu cota real.</p>
+        </div>
+      </details>
+
+      <details class="faq">
+        <summary>¿Por qué la primera posición GPS tarda 30–60 segundos sin conexión?</summary>
+        <div class="faq-a">
+          <p>Un receptor GPS necesita cielo despejado y un almanaque de satélites actualizado. Con datos móviles, iOS puede descargar datos de asistencia; sin conexión, el chip tiene que decodificar el almanaque desde los propios satélites. A cielo abierto suele tardar 30–60 segundos, y más bajo árboles, en un valle cerrado o junto a una pared.</p>
+          <p>Quédate quieto, aleja el teléfono del metal y abre Off-Grid Hike antes de salir del aparcamiento. Tras la primera posición, los puntos llegan rápido; solo un corte largo o un desplazamiento largo provocan otro arranque en frío.</p>
+        </div>
+      </details>
+
+      <details class="faq">
+        <summary>¿Por qué la altitud absoluta necesita una referencia y en qué difieren los tres modos?</summary>
+        <div class="faq-a">
+          <p>La presión indica cómo cambió el aire, no a qué altura estás. Los sistemas meteorológicos desplazan toda la columna de presión, así que una altitud barométrica sin calibrar puede desviarse 50–150 m o más. Una referencia es una altura conocida en un momento conocido. Off-Grid Hike ofrece tres modos:</p>
+          <ul>
+            <li><strong>Referencia GPS:</strong> usa la altitud GPS actual como referencia. No necesita mapa ni cartel; suele dar 10–30 m de precisión a cielo abierto. Es el más rápido y va bien si empiezas a caminar de inmediato.</li>
+            <li><strong>Altitud conocida:</strong> introduces la cota del mapa, de un cartel de sendero o de un vértice geodésico. Es la opción más precisa (unos pocos metros) si estás seguro del punto.</li>
+            <li><strong>Continuar desde la salida anterior:</strong> para seguir caminando el mismo día. La nueva ruta empieza en la altura con la que terminó la anterior, así una parada para comer no reinicia el dato. Útil cuando retomas justo donde lo dejaste.</li>
+          </ul>
+          <p>Tras fijar la referencia, los cambios relativos son fiables durante horas. Vuelve a calibrar cuando el tiempo cambie varios hPa o cuando un punto conocido no coincida con la app.</p>
+        </div>
+      </details>
+
+      <details class="faq">
+        <summary>¿Qué hago si mi dispositivo no tiene barómetro?</summary>
+        <div class="faq-a">
+          <p>Todos los iPhone que pueden ejecutar iOS 17 llevan barómetro, así que su ausencia suele indicar una avería del sensor o un iPad ejecutando la app de iPhone. Si la app avisa de que el sensor no está disponible: reinicia el iPhone, revisa Ajustes → Privacidad y seguridad → Movimiento y forma física, instala la última actualización de iOS y vuelve a probar en un interior normal.</p>
+          <p>Si sigue fallando, el sensor puede necesitar servicio de Apple. Off-Grid Hike no inventará una altitud por presión sin lectura de presión; las pantallas que dependen de ella seguirán no disponibles.</p>
+        </div>
+      </details>
+
+      <details class="faq">
+        <summary>¿La grabación continúa con la pantalla bloqueada?</summary>
+        <div class="faq-a">
+          <p>Sí, mientras haya una grabación activa y se haya permitido la ubicación en segundo plano. Con la pantalla bloqueada o con otra app abierta, iOS sigue entregando actualizaciones de ubicación y movimiento, así que la ruta y la serie de presión continúan.</p>
+          <p>Aun así, iOS puede pausar o cerrar una app en segundo plano si falta memoria, y forzar el cierre detiene la grabación: la recuperación por puntos de control cubre lo primero, no lo segundo. Detén la grabación al terminar para no dejar la app funcionando el resto del día.</p>
+        </div>
+      </details>
+
+      <details class="faq">
+        <summary>¿Por qué queda un hueco cuando el teléfono mata la app?</summary>
+        <div class="faq-a">
+          <p>iOS puede terminar una app en segundo plano cuando se queda sin memoria, y forzar el cierre siempre la detiene. Off-Grid Hike guarda la ruta actual en disco mientras graba, así que la excursión sobrevive al cierre, pero se pierden los últimos segundos posteriores al último punto de control. El hueco dura además hasta que vuelves a abrir la app, porque una app terminada no está grabando.</p>
+          <p>Abre Off-Grid Hike, recupera la ruta, continúa si hace falta y guarda. Para reducir el riesgo: no fuerces el cierre durante la ruta, no actives el modo de bajo consumo y evita abrir muchas apps de cámara o navegación que consumen memoria.</p>
+        </div>
+      </details>
+    </div>
+
+    <div class="faq-group">
+      <h2>Rutas, mapas y exportación</h2>
+
+      <details class="faq">
+        <summary>¿Por qué la página de la ruta muestra una cuadrícula en vez de un mapa?</summary>
+        <div class="faq-a">
+          <p>Off-Grid Hike no tiene código de red, así que no puede descargar teselas de mapa, e incluir mapas sin conexión haría la app enorme. La ruta se dibuja sobre una cuadrícula métrica local con escala, distancia y norte, de modo que puedes leer la forma y la longitud sin mapa.</p>
+          <p>Para ver la misma ruta sobre un mapa real, exporta GPX y ábrela en una app de mapas. La cuadrícula es una decisión deliberada por privacidad y tamaño, no una descarga fallida: no falta nada en tu grabación.</p>
+        </div>
+      </details>
+
+      <details class="faq">
+        <summary>¿Cómo exporto GPX y lo abro en Garmin BaseCamp, Google Earth o Strava?</summary>
+        <div class="faq-a">
+          <p>Abre la ruta, elige Exportar y luego GPX 1.1. El archivo se crea en la app y pasa a la hoja de compartir de iOS; guárdalo en Archivos o envíalo a otra app.</p>
+          <ul>
+            <li><strong>Garmin BaseCamp:</strong> Archivo → Importar a Mi colección y abre la ruta.</li>
+            <li><strong>Google Earth:</strong> Archivo → Abrir y elige el .gpx. Si usas Google Earth en la web, convierte antes el .gpx a KML, por ejemplo con Garmin BaseCamp.</li>
+            <li><strong>Strava:</strong> usa el sitio web, Subir actividad → elegir GPX. La app móvil está pensada sobre todo para grabar.</li>
+          </ul>
+          <p>Los nombres de los menús cambian entre versiones, pero cualquier app que lea GPX 1.1 abrirá el archivo. CSV y el paquete cifrado con AES-GCM se exportan igual; cada ruta puede usar los tres formatos.</p>
+        </div>
+      </details>
+    </div>
+
+    <div class="faq-group">
+      <h2>Batería y jornadas largas</h2>
+
+      <details class="faq">
+        <summary>¿Cómo aguanto la batería en una grabación de 8 horas?</summary>
+        <div class="faq-a">
+          <p>El GPS es lo que más gasta. Sal con la batería llena o lleva una batería externa y mantén la pantalla apagada: un teléfono bloqueado consume mucho menos que un gráfico siempre encendido. Baja el brillo, cierra otras apps de cámara y navegación y evita escuchar música por datos móviles. El modo avión va bien para Off-Grid Hike, pero bloquea las llamadas de emergencia; valóralo antes de salir.</p>
+          <p>El frío castiga la batería: lleva el teléfono en un bolsillo interior. Grabar de 6 a 10 horas es realista en muchos iPhone, pero influyen la antigüedad de la batería, la temperatura y la recepción GPS. Prueba primero en una ruta corta y no uses el teléfono como única navegación. Si activas el modo de bajo consumo, comprueba antes que la grabación sigue.</p>
+        </div>
+      </details>
+    </div>
+
+    <div class="faq-group">
+      <h2>Uso sin conexión y tus datos</h2>
+
+      <details class="faq">
+        <summary>¿Off-Grid Hike necesita conexión a internet?</summary>
+        <div class="faq-a">
+          <p>No, ni una sola vez. Off-Grid Hike no contiene código de red: ni peticiones HTTP, ni analítica, ni informes de fallos, ni anuncios, ni SDK de terceros. Puedes instalarla, poner el iPhone en modo avión y grabar una ruta completa sin cobertura.</p>
+          <p>No hay límite de tiempo ni dependencia de la conexión: la duración de una grabación depende solo del almacenamiento libre y de la batería del iPhone. Sin datos móviles, la primera posición GPS puede tardar más, porque el chip debe decodificar el almanaque satelital por su cuenta; después, los puntos llegan rápido.</p>
+        </div>
+      </details>
+
+      <details class="faq">
+        <summary>¿Hay algo que la app no pueda hacer sin conexión?</summary>
+        <div class="faq-a">
+          <p>Solo lo que necesita internet por naturaleza. Off-Grid Hike no tiene meteorología, ni teselas de mapa, ni servicio de rescate o navegación; la vista de ruta dibuja su propia cuadrícula de latitud y longitud precisamente porque descargar teselas exigiría una red.</p>
+          <p>AirDrop lo realiza iOS entre los dos dispositivos. Si se alejan fuera de alcance, iOS puede recurrir a una transferencia por internet; la app nunca sube nada. Las grabaciones están marcadas como excluidas de la copia de seguridad, pero la copia de iCloud la crean y controlan iOS y tus ajustes de iCloud, así que una copia aún podría contener datos de la app. Si una ruta debe quedarse solo en el teléfono, conserva tu propia exportación GPX/CSV y desactiva la copia de iCloud de este dispositivo.</p>
+        </div>
+      </details>
+
+      <details class="faq">
+        <summary>¿Cómo borro mis datos?</summary>
+        <div class="faq-a">
+          <p>Borra una ruta desde su pantalla de detalle; borra todas las grabaciones desde los ajustes de la app; o borra la app, lo que elimina todo su espacio, incluidas rutas, puntos de ruta, fotos y ajustes. No hay cuenta ni copia en servidores, así que no queda nada que borrar en remoto. Los archivos exportados a Archivos u otra app deben borrarse allí.</p>
+          <p>Si una copia de iCloud o del ordenador ya contiene datos de la app, esa copia la gestiona iOS: consulta Ajustes → [tu nombre] → iCloud → Gestionar almacenamiento de la cuenta → Copias de seguridad.</p>
+        </div>
+      </details>
+    </div>
+
+    <div class="faq-group">
+      <h2>Privacidad y contacto</h2>
+
+      <details class="faq">
+        <summary>¿Off-Grid Hike sube mi ubicación o mi ruta?</summary>
+        <div class="faq-a">
+          <p>No. Off-Grid Hike no contiene código de red: ni cliente HTTP, ni analítica, ni informes de fallos, ni anuncios, ni SDK de terceros. La ubicación, las lecturas del barómetro, los puntos de ruta y las fotos se quedan en el espacio de la app en el iPhone.</p>
+          <p>La app no hace ninguna petición de red y no tiene tienda ni cuenta, así que no hay nada que enviar a ningún sitio. La etiqueta de privacidad del App Store es No se recopilan datos.</p>
+        </div>
+      </details>
+
+      <details class="faq">
+        <summary>¿Cómo contacto con soporte?</summary>
+        <div class="faq-a">
+          <p>Escribe a <a href="mailto:593891991@qq.com">593891991@qq.com</a>. Incluye el modelo de iPhone, la versión de iOS, la versión de Off-Grid Hike y qué estabas haciendo cuando ocurrió el problema (por ejemplo, «grabación de 8 horas, pantalla bloqueada, modo de bajo consumo activado»). Ese detalle suele localizar la causa mejor que una descripción larga.</p>
+          <p>No envíes tu contraseña de Apple ni datos de pago completos; nunca los necesitamos. Es un proyecto independiente pequeño, así que las respuestas pueden tardar unos días. Como Off-Grid Hike no tiene tienda ni cuenta, no podemos consultar nada relacionado con el App Store; para esos temas, el Soporte de Apple puede ayudarte.</p>
+        </div>
+      </details>
+    </div>
+
+    <div class="contact-box">
+      <h2>¿Sigues atascado?</h2>
+      <p>Escríbenos con el modelo de iPhone, la versión de iOS y la de la app. Leemos todos los mensajes.</p>
+      <a class="mail" href="mailto:593891991@qq.com">593891991@qq.com</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== हिन्दी ============================== -->
+<section class="page" lang="hi">
+  <p class="lang-marker">हिन्दी</p>
+  <div class="wrap">
+    <div class="page-head">
+      <p class="eyebrow"><span class="dot" aria-hidden="true"></span>मदद · सामान्य प्रश्न</p>
+      <h1>सहायता और सामान्य प्रश्न</h1>
+      <p class="lead">Off-Grid Hike एक छोटा यंत्र है, पर पहाड़ों की लंबी यादें रखता है। नीचे वे चौदह सवाल हैं जो हाइकर सबसे ज़्यादा पूछते हैं; अगर आपका सवाल इनमें नहीं है, तो हमें लिखें।</p>
+      <p class="meta">Off-Grid Hike 1.x · iOS 17 या नया</p>
+    </div>
+
+    <div class="faq-group">
+      <h2>रिकॉर्डिंग और सटीकता</h2>
+
+      <details class="faq">
+        <summary>कार या केबिन में ऊँचाई क्यों खिसकती है?</summary>
+        <div class="faq-a">
+          <p>बैरोमीट्रिक अल्टीमीटर हवा का दबाव नापकर उसे ऊँचाई में बदलता है। बंद कार या दबाव वाला केबिन खुली हवा नहीं है: दरवाज़ा खोलना, एयर कंडीशनिंग, वेंटिलेशन और तापमान का बदलाव स्थानीय दबाव को हिलाते हैं, और ऐप उसे ऊँचाई के खिसकाव के रूप में दिखाता है। यह सेंटीमीटर नहीं, कई दसियों मीटर हो सकता है।</p>
+          <p>रिकॉर्डिंग के दौरान GPS का मेल उछाल को कम करता है, पर कोई दबाव सेंसर बंद केबिन के पार नहीं देख सकता। कार या विमान में ऊँचाई को सापेक्ष बदलाव मानें, अपनी असली ऊँचाई नहीं।</p>
+        </div>
+      </details>
+
+      <details class="faq">
+        <summary>ऑफ़लाइन में पहला GPS फ़िक्स 30–60 सेकंड क्यों लेता है?</summary>
+        <div class="faq-a">
+          <p>GPS रिसीवर को आसमान का साफ़ नज़ारा और ताज़ा सैटेलाइट अल्मनैक चाहिए। मोबाइल डेटा होने पर iOS सहायक डेटा ला सकता है; ऑफ़लाइन में चिप को अल्मनैक ख़ुद सैटेलाइट से डिकोड करना पड़ता है। खुले आसमान में इसमें आम तौर पर 30–60 सेकंड लगते हैं, और पेड़ों के नीचे, गहरी घाटी में या दीवार के पास ज़्यादा।</p>
+          <p>एक जगह खड़े रहें, फ़ोन को धातु से दूर रखें, और ट्रेलहेड से निकलने से पहले Off-Grid Hike खोल लें। पहले फ़िक्स के बाद ट्रैक पॉइंट जल्दी आते हैं; लंबे अंतराल या लंबी यात्रा के बाद ही फिर ठंडी शुरुआत होती है।</p>
+        </div>
+      </details>
+
+      <details class="faq">
+        <summary>पूर्ण ऊँचाई के लिए एंकर क्यों ज़रूरी है, और तीन एंकर मोड कैसे अलग हैं?</summary>
+        <div class="faq-a">
+          <p>दबाव बताता है कि हवा कैसे बदली, यह नहीं कि आप कितने ऊँचे हैं। मौसम पूरे दबाव-स्तंभ को खिसकाता है, इसलिए बिना एंकर की दबाव-ऊँचाई 50–150 मीटर या उससे ज़्यादा ग़लत हो सकती है। एंकर किसी ज्ञात पल की ज्ञात ऊँचाई है। Off-Grid Hike तीन मोड देता है:</p>
+          <ul>
+            <li><strong>GPS एंकर</strong> — मौजूदा GPS ऊँचाई को आधार बनाता है। नक्शा या ट्रेल साइन की ज़रूरत नहीं; खुले आसमान में आम तौर पर 10–30 मीटर सटीकता। सबसे जल्दी सेट होता है और तुरंत चलना शुरू करने के लिए अच्छा है।</li>
+            <li><strong>ज्ञात ऊँचाई</strong> — आप नक्शे, ट्रेल साइन या सर्वे मार्कर से उस जगह की ऊँचाई डालते हैं। अगर आप उस बिंदु के बारे में निश्चित हैं, तो यह सबसे सटीक विकल्प है (कुछ मीटर)।</li>
+            <li><strong>पिछली यात्रा की ऊँचाई अपनाएँ</strong> — उसी दिन आगे चलने के लिए: नई यात्रा वहीं से शुरू होती है जहाँ पिछली खत्म हुई थी, इसलिए खाने का ब्रेक संदर्भ को शून्य नहीं करता। जब आप वहीं से आगे बढ़ते हैं जहाँ रुके थे, तब उपयोगी।</li>
+          </ul>
+          <p>एंकर के बाद सापेक्ष बदलाव कई घंटों तक भरोसेमंद रहते हैं। जब मौसम कुछ hPa बदले, या कोई ज्ञात बिंदु ऐप से मेल न खाए, तो फिर से एंकर करें।</p>
+        </div>
+      </details>
+
+      <details class="faq">
+        <summary>अगर डिवाइस में बैरोमीटर न हो तो क्या करें?</summary>
+        <div class="faq-a">
+          <p>iOS 17 चलाने वाले हर iPhone में बैरोमीटर होता है, इसलिए इसका न होना आम तौर पर हार्डवेयर ख़राबी या iPad पर iPhone ऐप चलाने का मतलब होता है। अगर ऐप कहे कि सेंसर उपलब्ध नहीं: iPhone रीस्टार्ट करें, सेटिंग्स → प्राइवेसी और सुरक्षा → मोशन और फ़िटनेस जाँचें, नया iOS अपडेट करें, और सामान्य घर के अंदर फिर जाँचें।</p>
+          <p>फिर भी न चले तो सेंसर को Apple सर्विस की ज़रूरत हो सकती है। दबाव रीडिंग के बिना Off-Grid Hike दबाव-आधारित ऊँचाई नहीं गढ़ेगा; उस पर निर्भर स्क्रीन तब तक उपलब्ध नहीं रहेंगी।</p>
+        </div>
+      </details>
+
+      <details class="faq">
+        <summary>स्क्रीन बंद होने पर भी रिकॉर्डिंग चलती रहती है?</summary>
+        <div class="faq-a">
+          <p>हाँ, जब रिकॉर्डिंग सक्रिय हो और बैकग्राउंड लोकेशन की अनुमति हो। स्क्रीन बंद या दूसरा ऐप खुला होने पर भी iOS लोकेशन और मोशन अपडेट देता रहता है, इसलिए ट्रैक और दबाव की श्रृंखला जारी रहती है।</p>
+          <p>फिर भी मेमोरी कम पड़ने पर iOS बैकग्राउंड ऐप को रोक या बंद कर सकता है, और ज़बरदस्ती बंद करने पर रिकॉर्डिंग रुक जाती है; चेकपॉइंट रिकवरी पहली स्थिति संभालती है, दूसरी नहीं। काम ख़त्म होने पर रिकॉर्डिंग रोकें, ताकि ऐप दिनभर चलता न रहे।</p>
+        </div>
+      </details>
+
+      <details class="faq">
+        <summary>फ़ोन के ऐप को बंद करने के बाद रिकॉर्डिंग में अंतराल क्यों आता है?</summary>
+        <div class="faq-a">
+          <p>मेमोरी ख़त्म होने पर iOS बैकग्राउंड ऐप को बंद कर सकता है, और ज़बरदस्ती बंद करने पर वह निश्चित रूप से रुकता है। Off-Grid Hike रिकॉर्डिंग के दौरान मौजूदा ट्रैक को डिस्क पर सहेजता रहता है, इसलिए यात्रा बंद होने के बाद भी बची रहती है, पर आख़िरी चेकपॉइंट के बाद के कुछ सेकंड चले जाते हैं। अंतराल तब तक रहता है जब तक आप ऐप दोबारा न खोलें, क्योंकि बंद ऐप रिकॉर्ड नहीं कर रहा।</p>
+          <p>Off-Grid Hike खोलें, यात्रा बहाल करें, ज़रूरत हो तो जारी रखें, फिर सहेजें। जोखिम कम करने के लिए: हाइक के दौरान ज़बरदस्ती बंद न करें, लो पावर मोड बंद रखें, और मेमोरी खाने वाले कैमरा या नेविगेशन ऐप बार-बार न खोलें।</p>
+        </div>
+      </details>
+    </div>
+
+    <div class="faq-group">
+      <h2>ट्रैक, नक्शे और एक्सपोर्ट</h2>
+
+      <details class="faq">
+        <summary>ट्रैक पेज नक्शे के बजाय ग्रिड क्यों दिखाता है?</summary>
+        <div class="faq-a">
+          <p>Off-Grid Hike में नेटवर्किंग कोड नहीं है, इसलिए वह मैप टाइल डाउनलोड नहीं कर सकता, और ऑफ़लाइन नक्शे ऐप में जोड़ने से वह बहुत बड़ा हो जाएगा। ट्रैक स्थानीय मीट्रिक ग्रिड पर बनता है, जिसमें स्केल, दूरी और उत्तर दर्शाए जाते हैं, ताकि बिना नक्शे के भी रास्ते का आकार और लंबाई पढ़ी जा सके।</p>
+          <p>उसी ट्रैक को असली नक्शे पर देखने के लिए GPX निर्यात करें और किसी मैप ऐप में खोलें। ग्रिड प्राइवेसी और आकार के लिए जानबूझकर लिया गया फ़ैसला है, डाउनलोड की विफलता नहीं; आपकी रिकॉर्डिंग में कुछ भी कम नहीं है।</p>
+        </div>
+      </details>
+
+      <details class="faq">
+        <summary>GPX कैसे निर्यात करें और Garmin BaseCamp, Google Earth या Strava में कैसे खोलें?</summary>
+        <div class="faq-a">
+          <p>यात्रा खोलें, एक्सपोर्ट चुनें, फिर GPX 1.1। फ़ाइल ऐप में बनती है और iOS शेयर शीट को मिलती है; उसे Files में सहेजें या किसी दूसरे ऐप को भेजें।</p>
+          <ul>
+            <li><strong>Garmin BaseCamp:</strong> File → My Collection में इंपोर्ट करें, फिर ट्रैक खोलें।</li>
+            <li><strong>Google Earth:</strong> File → Open और .gpx चुनें। वेब पर Google Earth के लिए, पहले .gpx को KML में बदलें, जैसे Garmin BaseCamp से।</li>
+            <li><strong>Strava:</strong> वेबसाइट पर Upload activity → GPX चुनें। मोबाइल ऐप मुख्य रूप से रिकॉर्डिंग के लिए है।</li>
+          </ul>
+          <p>संस्करणों में मेन्यू के नाम बदलते रहते हैं, पर GPX 1.1 पढ़ने वाला कोई भी ऐप फ़ाइल खोलेगा। CSV और AES-GCM एन्क्रिप्टेड पैकेज भी उसी तरह निर्यात होते हैं; हर यात्रा तीनों फ़ॉर्मैट इस्तेमाल कर सकती है।</p>
+        </div>
+      </details>
+    </div>
+
+    <div class="faq-group">
+      <h2>बैटरी और लंबे दिन</h2>
+
+      <details class="faq">
+        <summary>8 घंटे की रिकॉर्डिंग में बैटरी कैसे बचाएँ?</summary>
+        <div class="faq-a">
+          <p>सबसे ज़्यादा बैटरी GPS खाता है। पूरा चार्ज करके निकलें या पावर बैंक रखें, और स्क्रीन बंद रखें: लॉक फ़ोन खुली चार्ट स्क्रीन से कहीं कम बिजली लेता है। ब्राइटनेस घटाएँ, दूसरे कैमरा और नेविगेशन ऐप बंद करें, और मोबाइल डेटा पर संगीत स्ट्रीम न करें। एयरप्लेन मोड Off-Grid Hike के लिए ठीक है, पर आपातकालीन कॉल रोकता है; निकलने से पहले सोच लें।</p>
+          <p>ठंड बैटरी को नुकसान पहुँचाती है — फ़ोन भीतरी जेब में रखें। कई iPhone पर 6–10 घंटे की रिकॉर्डिंग वास्तविक है, पर बैटरी की उम्र, तापमान और GPS रिसेप्शन असर डालते हैं। पहले छोटी हाइक पर जाँचें और फ़ोन को अकेला नेविगेशन न मानें। लो पावर मोड चालू करने से पहले जाँचें कि रिकॉर्डिंग जारी है।</p>
+        </div>
+      </details>
+    </div>
+
+    <div class="faq-group">
+      <h2>ऑफ़लाइन उपयोग और आपका डेटा</h2>
+
+      <details class="faq">
+        <summary>क्या Off-Grid Hike को इंटरनेट कनेक्शन चाहिए?</summary>
+        <div class="faq-a">
+          <p>नहीं — एक बार भी नहीं। Off-Grid Hike में नेटवर्किंग कोड नहीं है: न HTTP अनुरोध, न एनालिटिक्स, न क्रैश रिपोर्टिंग, न विज्ञापन, न तीसरे पक्ष का SDK। आप इसे इंस्टॉल करके iPhone को एयरप्लेन मोड में रख सकते हैं और बिना सिग्नल पूरी यात्रा रिकॉर्ड कर सकते हैं।</p>
+          <p>रिकॉर्डिंग की कोई समय-सीमा नहीं और कनेक्शन पर निर्भरता नहीं: कितनी देर रिकॉर्ड होगा, यह सिर्फ़ iPhone की उपलब्ध स्टोरेज और बैटरी पर निर्भर है। मोबाइल डेटा के बिना पहला GPS फ़िक्स ज़्यादा समय ले सकता है, क्योंकि चिप को सैटेलाइट अल्मनैक ख़ुद डिकोड करना पड़ता है; उसके बाद ट्रैक पॉइंट जल्दी आते हैं।</p>
+        </div>
+      </details>
+
+      <details class="faq">
+        <summary>क्या कोई चीज़ है जो ऑफ़लाइन नहीं हो सकती?</summary>
+        <div class="faq-a">
+          <p>सिर्फ़ वे चीज़ें जिनके लिए इंटरनेट स्वाभाविक रूप से ज़रूरी है। Off-Grid Hike में मौसम, मैप टाइल या बचाव/नेविगेशन सेवा नहीं है; ट्रैक व्यू अपनी अक्षांश-देशांतर ग्रिड ख़ुद बनाता है, ठीक इसलिए कि मैप टाइल डाउनलोड करने के लिए नेटवर्क चाहिए होगा।</p>
+          <p>AirDrop iOS दोनों डिवाइसों के बीच पूरा करता है। अगर वे एक-दूसरे की रेंज से बाहर चले जाएँ, तो iOS इंटरनेट ट्रांसफ़र पर चला जा सकता है; ऐप ख़ुद कभी कुछ अपलोड नहीं करता। रिकॉर्डिंग फ़ाइलों पर बैकअप से बाहर रखने का चिह्न है, पर iCloud डिवाइस बैकअप iOS और आपकी iCloud सेटिंग्स बनाते और नियंत्रित करते हैं, इसलिए बैकअप में ऐप डेटा फिर भी हो सकता है। अगर कोई ट्रैक सिर्फ़ फ़ोन पर ही रहना चाहिए, तो अपना GPX/CSV निर्यात सँभालकर रखें और इस डिवाइस का iCloud बैकअप बंद करें।</p>
+        </div>
+      </details>
+
+      <details class="faq">
+        <summary>अपना डेटा कैसे हटाएँ?</summary>
+        <div class="faq-a">
+          <p>किसी एक यात्रा को उसकी विवरण स्क्रीन से हटाएँ; सारी रिकॉर्डिंग ऐप की सेटिंग्स से हटाएँ; या ऐप हटा दें, जिससे उसका पूरा सैंडबॉक्स, रिकॉर्डिंग, वेपॉइंट, फ़ोटो और सेटिंग्स चले जाएँगे। कोई खाता और सर्वर पर कोई प्रति नहीं है, इसलिए दूर से हटाने के लिए कुछ बाक़ी नहीं। Files या किसी दूसरे ऐप में सहेजी गई फ़ाइलें वहीं से हटानी होंगी।</p>
+          <p>अगर iCloud या कंप्यूटर बैकअप में पहले से ऐप का डेटा है, तो वह बैकअप iOS संभालता है: सेटिंग्स → [आपका नाम] → iCloud → Manage Account Storage → Backups देखें।</p>
+        </div>
+      </details>
+    </div>
+
+    <div class="faq-group">
+      <h2>प्राइवेसी और संपर्क</h2>
+
+      <details class="faq">
+        <summary>क्या Off-Grid Hike मेरी लोकेशन या ट्रैक अपलोड करता है?</summary>
+        <div class="faq-a">
+          <p>नहीं। Off-Grid Hike में नेटवर्किंग कोड नहीं है: न HTTP क्लाइंट, न एनालिटिक्स, न क्रैश रिपोर्टिंग, न विज्ञापन, न तीसरे पक्ष का SDK। लोकेशन, बैरोमीटर रीडिंग, वेपॉइंट और फ़ोटो iPhone पर ऐप के सैंडबॉक्स में रहते हैं।</p>
+          <p>ऐप कोई नेटवर्क अनुरोध नहीं करता और उसमें कोई स्टोर या खाता नहीं है, इसलिए कहीं भेजने के लिए कुछ नहीं है। App Store प्राइवेसी लेबल है: कोई डेटा एकत्र नहीं।</p>
+        </div>
+      </details>
+
+      <details class="faq">
+        <summary>सहायता से कैसे संपर्क करें?</summary>
+        <div class="faq-a">
+          <p><a href="mailto:593891991@qq.com">593891991@qq.com</a> पर ईमेल करें। अपने iPhone का मॉडल, iOS संस्करण, Off-Grid Hike संस्करण, और समस्या के समय आप क्या कर रहे थे (जैसे “8 घंटे की रिकॉर्डिंग, स्क्रीन बंद, लो पावर मोड चालू”) लिखें। यह विवरण लंबे वर्णन से जल्दी कारण पहचानता है।</p>
+          <p>अपना Apple खाता पासवर्ड या पूरी भुगतान जानकारी न भेजें; हमें उसकी कभी ज़रूरत नहीं होती। यह एक छोटा स्वतंत्र प्रोजेक्ट है, इसलिए जवाब में कुछ दिन लग सकते हैं। चूँकि Off-Grid Hike में कोई स्टोर या खाता नहीं है, हम App Store से जुड़ी किसी बात की जाँच नहीं कर सकते; उन मामलों में Apple Support मदद कर सकता है।</p>
+        </div>
+      </details>
+    </div>
+
+    <div class="contact-box">
+      <h2>अब भी अटके हैं?</h2>
+      <p>अपने iPhone का मॉडल, iOS संस्करण और ऐप संस्करण लिखकर ईमेल करें। हम हर संदेश पढ़ते हैं।</p>
+      <a class="mail" href="mailto:593891991@qq.com">593891991@qq.com</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== العربية ============================== -->
+<section class="page" lang="ar" dir="rtl">
+  <p class="lang-marker">العربية</p>
+  <div class="wrap">
+    <div class="page-head">
+      <p class="eyebrow"><span class="dot" aria-hidden="true"></span>مساعدة · الأسئلة الشائعة</p>
+      <h1>الدعم والأسئلة الشائعة</h1>
+      <p class="lead">Off-Grid Hike أداة صغيرة، لكنها تحفظ ذكريات طويلة عن الجبال. في الأسفل إجابات عن أربعة عشر سؤالًا يطرحها المشاة كثيرًا؛ وإن لم تجد سؤالك، فاكتب إلينا.</p>
+      <p class="meta">Off-Grid Hike 1.x · iOS 17 أو أحدث</p>
+    </div>
+
+    <div class="faq-group">
+      <h2>التسجيل والدقة</h2>
+
+      <details class="faq">
+        <summary>لماذا ينزاح الارتفاع داخل السيارة أو المقصورة؟</summary>
+        <div class="faq-a">
+          <p>يقيس مقياس الارتفاع البارومتري ضغط الهواء ثم يحوّله إلى ارتفاع. السيارة المغلقة أو مقصورة الطائرة المضغوطة ليستا هواءً حرًا: فتح الباب، والتكييف، والتهوية، وتغيّر الحرارة كلها تحرّك الضغط المحلي، فيعرضه التطبيق كانزياح في الارتفاع. قد يكون عشرات الأمتار لا سنتيمترات.</p>
+          <p>يخفّف دمج GPS من القفزات أثناء التسجيل، لكن لا يمكن لأي مستشعر ضغط أن يرى عبر مقصورة مغلقة. داخل السيارة أو الطائرة، اقرأ الارتفاع كتغيّر نسبي، لا كارتفاعك الحقيقي.</p>
+        </div>
+      </details>
+
+      <details class="faq">
+        <summary>لماذا يستغرق أول تثبيت GPS من 30 إلى 60 ثانية دون اتصال؟</summary>
+        <div class="faq-a">
+          <p>يحتاج مستقبل GPS إلى رؤية صافية للسماء وإلى تقويم ساتلي حديث. مع بيانات الجوال يستطيع iOS جلب بيانات مساعدة؛ أما دون اتصال فيجب على الشريحة فكّ التقويم من الأقمار نفسها. في السماء المفتوحة يستغرق ذلك عادة من 30 إلى 60 ثانية، وأطول تحت الأشجار أو في وادٍ عميق أو قرب جدار.</p>
+          <p>قف ثابتًا، وأبعد الهاتف عن المعدن، وافتح Off-Grid Hike قبل مغادرة نقطة البداية. بعد أول تثبيت تصل النقاط بسرعة؛ ولا يعود البدء البارد إلا بعد انقطاع طويل أو انتقال بعيد.</p>
+        </div>
+      </details>
+
+      <details class="faq">
+        <summary>لماذا يحتاج الارتفاع المطلق إلى مرجع، وكيف تختلف الأوضاع الثلاثة؟</summary>
+        <div class="faq-a">
+          <p>يخبرك الضغط كيف تغيّر الهواء، لا كم ترتفع. تحرّك أنظمة الطقس عمود الضغط كله، لذا قد يخطئ الارتفاع البارومتري غير المرجعي بمقدار 50–150 مترًا أو أكثر. النقطة المرجعية ارتفاع معروف في لحظة معروفة. يقدّم Off-Grid Hike ثلاثة أوضاع:</p>
+          <ul>
+            <li><strong>مرجع GPS</strong> — يستخدم ارتفاع GPS الحالي كأساس. لا يحتاج خريطة أو لافتة؛ ودقته عادة 10–30 مترًا في السماء المفتوحة. أسرع ضبطًا، ومناسب لمن يبدأ المشي فورًا.</li>
+            <li><strong>ارتفاع معروف</strong> — تُدخل ارتفاع الموضع من خريطة أو لافتة درب أو علامة مساحية. وهو الخيار الأدق (بضعة أمتار) إذا كنت متأكدًا من النقطة.</li>
+            <li><strong>الاستمرار من نهاية الرحلة السابقة</strong> — لمن يواصل السير في اليوم نفسه: تبدأ الرحلة الجديدة من الارتفاع الذي انتهت عنده السابقة، فتوقف الغداء لا يصفّر المرجع. مفيد عندما تكمل من حيث توقفت.</li>
+          </ul>
+          <p>بعد التثبيت تبقى التغيّرات النسبية موثوقة لساعات. أعد التثبيت عندما يتغيّر الطقس بعدة hPa، أو عندما يخالف موضع معروف ما يعرضه التطبيق.</p>
+        </div>
+      </details>
+
+      <details class="faq">
+        <summary>ماذا أفعل إذا لم يكن في الجهاز بارومتر؟</summary>
+        <div class="faq-a">
+          <p>كل iPhone يشغّل iOS 17 فيه بارومتر، لذا غالبًا يعني غيابه عطلًا في العتاد، أو تشغيل تطبيق iPhone على iPad. إذا أبلغ التطبيق بأن المستشعر غير متاح: أعد تشغيل iPhone، وتحقق من الإعدادات ← الخصوصية والأمان ← الحركة واللياقة، وثبّت أحدث تحديث لـiOS، ثم اختبر مجددًا في مكان داخلي عادي.</p>
+          <p>إذا استمر الفشل فقد يحتاج المستشعر إلى صيانة من Apple. لن يخترع Off-Grid Hike ارتفاعًا بالضغط دون قراءة ضغط؛ وستبقى الشاشات المعتمدة عليه غير متاحة.</p>
+        </div>
+      </details>
+
+      <details class="faq">
+        <summary>هل يستمر التسجيل عندما تكون الشاشة مقفلة؟</summary>
+        <div class="faq-a">
+          <p>نعم، ما دام هناك تسجيل نشط ومسموح بالموقع في الخلفية. مع قفل الشاشة أو فتح تطبيق آخر، يواصل iOS تسليم تحديثات الموقع والحركة، فيستمر المسار وسلسلة الضغط.</p>
+          <p>ومع ذلك قد يوقف iOS تطبيقًا في الخلفية أو يغلقه عند نقص الذاكرة، وإغلاق التطبيق قسرًا يوقف التسجيل؛ وتغطي استعادة نقاط الحفظ الحالة الأولى لا الثانية. أوقف التسجيل عند الانتهاء كي لا يبقى التطبيق يعمل بقية اليوم.</p>
+        </div>
+      </details>
+
+      <details class="faq">
+        <summary>لماذا تظهر فجوة بعد أن يغلق الهاتف التطبيق؟</summary>
+        <div class="faq-a">
+          <p>قد يوقف iOS تطبيقًا في الخلفية عند نفاد الذاكرة، والإغلاق القسري يوقفه دائمًا. يحفظ Off-Grid Hike المسار الحالي على القرص أثناء التسجيل، فتبقى الرحلة بعد الإغلاق، لكن الثواني الأخيرة بعد آخر نقطة حفظ تضيع. وتستمر الفجوة حتى تعيد فتح التطبيق، لأن التطبيق الموقوف لا يسجّل.</p>
+          <p>أعد فتح Off-Grid Hike، واستعد الرحلة، وتابع إن لزم، ثم احفظ. لتقليل الخطر: لا تغلق التطبيق قسرًا أثناء المشي، وأبقِ وضع الطاقة المنخفضة مغلقًا، وتجنّب فتح تطبيقات كاميرا أو ملاحة كثيرة تستهلك الذاكرة.</p>
+        </div>
+      </details>
+    </div>
+
+    <div class="faq-group">
+      <h2>المسارات والخرائط والتصدير</h2>
+
+      <details class="faq">
+        <summary>لماذا تعرض صفحة المسار شبكة بدلًا من خريطة؟</summary>
+        <div class="faq-a">
+          <p>لا يحتوي Off-Grid Hike على شيفرة اتصال، لذا لا يستطيع تنزيل بلاطات الخرائط، وإضافة خرائط دون اتصال ستجعل حجم التطبيق ضخمًا. يُرسم المسار على شبكة مترية محلية مع المقياس والمسافة واتجاه الشمال، لتقرأ شكل الطريق وطوله دون خريطة.</p>
+          <p>لرؤية المسار نفسه على خريطة حقيقية، صدّره بصيغة GPX وافتحه في تطبيق خرائط. الشبكة خيار متعمّد للخصوصية والحجم، وليست فشل تنزيل؛ لا ينقص تسجيلك شيء.</p>
+        </div>
+      </details>
+
+      <details class="faq">
+        <summary>كيف أصدّر GPX وأفتحه في Garmin BaseCamp أو Google Earth أو Strava؟</summary>
+        <div class="faq-a">
+          <p>افتح الرحلة، واختر تصدير، ثم GPX 1.1. يُنشأ الملف داخل التطبيق ويُسلَّم إلى قائمة المشاركة في iOS؛ احفظه في Files أو أرسله إلى تطبيق آخر.</p>
+          <ul>
+            <li><strong>Garmin BaseCamp:</strong> File ← Import into My Collection ثم افتح المسار.</li>
+            <li><strong>Google Earth:</strong> File ← Open واختر ملف .gpx. ولاستخدام Google Earth على الويب، حوّل ملف .gpx أولًا إلى KML، مثلًا عبر Garmin BaseCamp.</li>
+            <li><strong>Strava:</strong> استخدم الموقع، Upload activity ← اختر GPX. وتطبيق الجوال مخصّص أساسًا للتسجيل.</li>
+          </ul>
+          <p>تتغير أسماء القوائم بين الإصدارات، لكن أي تطبيق يقرأ GPX 1.1 سيفتح الملف. ويُصدَّر CSV والحزمة المشفّرة بـAES-GCM بالطريقة نفسها؛ وكل رحلة يمكنها استخدام الصيغ الثلاث.</p>
+        </div>
+      </details>
+    </div>
+
+    <div class="faq-group">
+      <h2>البطارية والأيام الطويلة</h2>
+
+      <details class="faq">
+        <summary>كيف أحافظ على البطارية في تسجيل مدته 8 ساعات؟</summary>
+        <div class="faq-a">
+          <p>GPS هو أكبر مستهلك للبطارية. ابدأ بشحن كامل أو احمل بطارية متنقلة، وأبقِ الشاشة مطفأة: الهاتف المقفل يستهلك أقل بكثير من رسم بياني مفتوح. خفّض السطوع، وأغلق تطبيقات الكاميرا والملاحة الأخرى، وتجنّب بث الموسيقى عبر بيانات الجوال. وضع الطيران مناسب لـOff-Grid Hike لكنه يمنع مكالمات الطوارئ، فقرّر قبل الانطلاق.</p>
+          <p>البرد يضر بالبطارية — احمل الهاتف في جيب داخلي. تسجيل 6–10 ساعات واقعي على كثير من أجهزة iPhone، لكن عمر البطارية والحرارة واستقبال GPS تؤثر. اختبر في نزهة أقصر أولًا، ولا تعتمد على الهاتف كوسيلة الملاحة الوحيدة. وإذا شغّلت وضع الطاقة المنخفضة، فتأكد أولًا من استمرار التسجيل.</p>
+        </div>
+      </details>
+    </div>
+
+    <div class="faq-group">
+      <h2>الاستخدام دون اتصال وبياناتك</h2>
+
+      <details class="faq">
+        <summary>هل يحتاج Off-Grid Hike إلى اتصال بالإنترنت؟</summary>
+        <div class="faq-a">
+          <p>لا — ولا مرة واحدة. لا يحتوي Off-Grid Hike على شيفرة اتصال بالشبكة: لا طلبات HTTP، ولا تحليلات، ولا تقارير أعطال، ولا إعلانات، ولا أي SDK من طرف ثالث. يمكنك تثبيته، ووضع iPhone في وضع الطيران، وتسجيل رحلة كاملة بلا إشارة.</p>
+          <p>لا يوجد حدّ زمني ولا حاجة إلى اتصال: مدة التسجيل تعتمد فقط على المساحة المتاحة والبطارية في iPhone. ومن دون بيانات الجوال قد يستغرق أول تثبيت GPS وقتًا أطول، لأن الشريحة يجب أن تفكّ التقويم الساتلي بنفسها؛ وبعد ذلك تصل نقاط المسار بسرعة.</p>
+        </div>
+      </details>
+
+      <details class="faq">
+        <summary>هل هناك ما لا يستطيع التطبيق فعله دون اتصال؟</summary>
+        <div class="faq-a">
+          <p>فقط ما يحتاج إلى الإنترنت بطبيعته. لا يقدّم Off-Grid Hike طقسًا ولا بلاطات خرائط ولا خدمة إنقاذ أو ملاحة؛ ويعرض المسار على شبكة خطوط الطول والعرض يرسمها بنفسه، تحديدًا لأن تنزيل بلاطات الخرائط يحتاج إلى شبكة.</p>
+          <p>يتولى iOS تنفيذ AirDrop بين الجهازين. وإذا ابتعد أحدهما عن نطاق الآخر، فقد يلجأ iOS إلى نقل عبر الإنترنت؛ أما التطبيق نفسه فلا يرفع أي شيء. تُعلَّم ملفات التسجيل بأنها مستبعدة من النسخ الاحتياطي، لكن نسخ iCloud الاحتياطية ينشئها ويتحكم بها iOS وإعدادات iCloud لديك، لذا قد تحتوي النسخة على بيانات التطبيق رغم ذلك. وإذا وجب أن يبقى مسار ما على الهاتف وحده، فاحتفظ بتصدير GPX/CSV الخاص بك وأوقف نسخ iCloud الاحتياطي لهذا الجهاز.</p>
+        </div>
+      </details>
+
+      <details class="faq">
+        <summary>كيف أحذف بياناتي؟</summary>
+        <div class="faq-a">
+          <p>احذف رحلة واحدة من شاشة تفاصيلها؛ أو احذف كل التسجيلات من إعدادات التطبيق؛ أو احذف التطبيق، فيُحذف كامل مساحته بما فيها التسجيلات ونقاط الطريق والصور والإعدادات. لا حساب ولا نسخة على خادم، لذا لا شيء آخر يُحذف عن بُعد. أما الملفات المصدّرة إلى Files أو تطبيق آخر فتُحذف من هناك.</p>
+          <p>وإذا كانت نسخة iCloud أو نسخة الكمبيوتر تحتوي مسبقًا بيانات التطبيق، فتلك النسخة يديرها iOS: راجع الإعدادات ← [اسمك] ← iCloud ← إدارة مساحة الحساب ← النسخ الاحتياطية.</p>
+        </div>
+      </details>
+    </div>
+
+    <div class="faq-group">
+      <h2>الخصوصية والتواصل</h2>
+
+      <details class="faq">
+        <summary>هل يرفع Off-Grid Hike موقعي أو مساري؟</summary>
+        <div class="faq-a">
+          <p>لا. لا يحتوي Off-Grid Hike على شيفرة اتصال بالشبكة: لا عميل HTTP، ولا تحليلات، ولا تقارير أعطال، ولا إعلانات، ولا SDK من طرف ثالث. تبقى بيانات الموقع وقراءات البارومتر ونقاط الطريق والصور في مساحة التطبيق على iPhone.</p>
+          <p>لا يجري التطبيق أي طلب عبر الشبكة، ولا يوجد فيه متجر أو حساب، لذا لا شيء يُرسَل إلى أي مكان. ملصق الخصوصية في App Store: لا تُجمع بيانات.</p>
+        </div>
+      </details>
+
+      <details class="faq">
+        <summary>كيف أتواصل مع الدعم؟</summary>
+        <div class="faq-a">
+          <p>راسلنا على <a href="mailto:593891991@qq.com">593891991@qq.com</a>. ضمّن طراز iPhone، وإصدار iOS، وإصدار Off-Grid Hike، وما كنت تفعله عند حدوث المشكلة (مثل «تسجيل 8 ساعات، شاشة مقفلة، وضع الطاقة المنخفضة مفعّل»). هذه التفاصيل تحدد السبب أسرع من وصف طويل.</p>
+          <p>لا ترسل كلمة مرور حساب Apple أو بيانات دفع كاملة؛ فنحن لا نحتاجها أبدًا. هذا مشروع مستقل صغير، لذا قد تستغرق الردود بضعة أيام. وبما أنه لا يوجد في Off-Grid Hike متجر ولا حساب، لا يمكننا البحث في أي أمر يخص App Store؛ ويمكن لدعم Apple مساعدتك في تلك الأمور.</p>
+        </div>
+      </details>
+    </div>
+
+    <div class="contact-box">
+      <h2>ما زالت المشكلة؟</h2>
+      <p>راسلنا بطراز iPhone وإصدار iOS وإصدار التطبيق. نقرأ كل رسالة.</p>
+      <a class="mail" href="mailto:593891991@qq.com">593891991@qq.com</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-inner">
+    <p class="foot-brand">Off-Grid Hike · 断网徒步</p>
+    <p class="foot-note"><span class="i18n" lang="en">Offline by design. No accounts, no tracking, no cookies.</span><span class="i18n" lang="zh-Hans">离线设计。没有账号，没有追踪，没有 Cookie。</span><span class="i18n" lang="es">Diseñada para funcionar sin conexión. Sin cuentas, sin rastreo, sin cookies.</span><span class="i18n" lang="hi">ऑफ़लाइन काम करने के लिए बना। कोई खाता नहीं, कोई ट्रैकिंग नहीं, कोई कुकी नहीं।</span><span class="i18n" lang="ar">مصمّم ليعمل دون اتصال. لا حسابات، ولا تتبّع، ولا ملفات تعريف ارتباط.</span></p>
+    <p class="foot-links">
+      <a href="privacy.html"><span class="i18n" lang="en">Privacy</span><span class="i18n" lang="zh-Hans">隐私</span><span class="i18n" lang="es">Privacidad</span><span class="i18n" lang="hi">गोपनीयता</span><span class="i18n" lang="ar">الخصوصية</span></a>
+      <a href="support.html"><span class="i18n" lang="en">Support</span><span class="i18n" lang="zh-Hans">支持</span><span class="i18n" lang="es">Ayuda</span><span class="i18n" lang="hi">सहायता</span><span class="i18n" lang="ar">الدعم</span></a>
+      <a href="terms.html"><span class="i18n" lang="en">Terms</span><span class="i18n" lang="zh-Hans">条款</span><span class="i18n" lang="es">Términos</span><span class="i18n" lang="hi">शर्तें</span><span class="i18n" lang="ar">الشروط</span></a>
+      <a href="mailto:593891991@qq.com">593891991@qq.com</a>
+    </p>
+    <p class="foot-copy">© 2026 Off-Grid Hike · 断网徒步</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var root = document.documentElement;
+  var buttons = document.querySelectorAll("[data-set-lang]");
+  var meta = {
+    en: { t: "Support & FAQ — Off-Grid Hike", d: "Off-Grid Hike support: altitude drift, offline GPS, anchors, exports, battery, offline recording and data deletion — answered for hikers." },
+    "zh-Hans": { t: "支持与常见问题 — Off-Grid Hike 断网徒步", d: "断网徒步支持：海拔漂移、离线 GPS、锚点、导出、电池、离线记录与删除数据，为徒步者逐一解答。" },
+    es: { t: "Ayuda y preguntas frecuentes — Off-Grid Hike", d: "Ayuda de Off-Grid Hike: desviación de altitud, GPS sin conexión, referencias, exportación, batería, grabación sin conexión y borrar datos." },
+    hi: { t: "सहायता और सामान्य प्रश्न — Off-Grid Hike", d: "Off-Grid Hike सहायता: ऊँचाई का खिसकाव, ऑफ़लाइन GPS, एंकर, एक्सपोर्ट, बैटरी, ऑफ़लाइन रिकॉर्डिंग और डेटा हटाना — हाइकर के लिए जवाब।" },
+    ar: { t: "الدعم والأسئلة الشائعة — Off-Grid Hike", d: "دعم Off-Grid Hike: انزياح الارتفاع، وGPS دون اتصال، والمراجع، والتصدير، والبطارية، والتسجيل دون اتصال، وحذف البيانات — إجابات للمشاة." }
+  };
+  function sync(lang) {
+    root.lang = lang;
+    root.setAttribute("data-lang", lang);
+    root.dir = lang === "ar" ? "rtl" : "ltr";
+    for (var i = 0; i < buttons.length; i++) {
+      buttons[i].setAttribute("aria-pressed", buttons[i].getAttribute("data-set-lang") === lang ? "true" : "false");
+    }
+    if (meta[lang]) {
+      document.title = meta[lang].t;
+      var md = document.querySelector('meta[name="description"]');
+      if (md) { md.setAttribute("content", meta[lang].d); }
+    }
+    try { localStorage.setItem("baroline-lang", lang); } catch (e) {}
+    try {
+      var u = new URL(location.href);
+      if (lang === "en") { u.searchParams.delete("lang"); } else { u.searchParams.set("lang", lang); }
+      history.replaceState(null, "", u.href);
+    } catch (e) {}
+  }
+  for (var i = 0; i < buttons.length; i++) {
+    buttons[i].addEventListener("click", function () { sync(this.getAttribute("data-set-lang")); });
+  }
+  sync(root.getAttribute("data-lang") || "en");
+})();
+</script>
+</body>
+</html>
